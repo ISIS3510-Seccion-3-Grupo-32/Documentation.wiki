@@ -52,3 +52,21 @@ The current iteration of the prototype of the app can be found in the link below
 prototype; (v) navigational patterns.). Now you have to fully apply these aspects
 and concepts into your prototype. You have to implement and show us these
 aspects in 2*X views. X is the number of members of your group.
+
+
+
+All your product backlog listed as issues on each of your repos (with the GitLab
+tool, not on the wiki), detailing the features to be developed and their respective
+deadlines. These should cover backend + frontend + analytics. The repos are
+properly organized. You are expected to create milestones and assign issues
+accordingly.
+• The architectural design for the app you’ve chosen. Here, we expect the
+following:
+o Components diagram
+o Deployment diagram
+o Class diagram
+o An explanation for the rationale behind the decisions you made in the
+architecture.
+• Implement in code at least one architectural pattern for each platform. This
+development should follow the Gitflow Workflow. Each teammate should make a
+branch for feature and have been peer-reviewed by the others
