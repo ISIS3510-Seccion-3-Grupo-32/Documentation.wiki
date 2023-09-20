@@ -68,7 +68,7 @@ accordingly.
 
 ## Class Diagram
 
-##Rationale
+## Rationale
 o An explanation for the rationale behind the decisions you made in the architecture.
 
 
