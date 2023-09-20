@@ -62,9 +62,9 @@ accordingly.
 
 
 # Architectural design
-## Components diagram
+## Components Diagram
 
-## Deployment diagram
+## Deployment Diagram
 
 ## Class Diagram
 
