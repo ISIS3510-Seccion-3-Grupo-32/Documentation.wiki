@@ -1,0 +1,51 @@
+# Value Proposition
+
+How the smart features help me to generate value?, How the CAS
+features help me to generate value?. 
+
+
+
+# Prototype Design
+## Color Palette
+![colors](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS6/colors.jpeg)
+
+**Rationale:** We had 3 basic iterations of design, as related in the issue we started with a two color Blue Navy and blue palette, we then switched to a color identity trying to reflect our three colors of gridmap, then, we realized that that idea was convoluted and resulted in some crude design choices that we plainly didn't liked at all, we got some of the pastel colors and we decided three basic shades of green for buttons and deepness, also White as a main emphasis color and black for fonts and texts fields.
+
+## Fonts
+
+Currently in our Prototype we are using "DM Sans" as it looked and fit in with our design choices. Using bold, and normal, to differentiate importance and titles, however we are looking into using thin, extralight, light, regular, medium, semibold, bold, extrabold, and black version of DM Sans to have a broader scope and more options within the same Font. In the following image, taken from [fontpair](https://www.fontpair.co/fonts/dmsans) you can see the font.
+
+![dm sans](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS6/dm%20sans.png)
+
+## Chosen Icons
+
+Even though we still have not chosen our logo, we are currently designing various sketches of the logos, so we can democratically vote on them, and have one by the end of this sprint. Below there are two logos, which we have liked. Overall, we are using small and simple icons, reminiscent of the work done in The Noun Project, as we believe that flat design is more fitting and overall intone with the rest of our app. We are currently talking to an art student called Daniela, for she is going to help us a bit with the color theory, to make it more esthetically appeasing, since she has much more experience on the subject. The idea is to interview her on Tuesday, September 19th, so she can give us an appreciation on this aspect. 
+
+![logo2](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS6/SafeGo.png)
+
+![logo](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS6/logo.jpeg)
+
+
+## UI Prototype and Navigational Patterns
+
+Below are the different iterations that we have gone through with our prototype. We have tried different designs, and slight variations of the same colors, so we can choose out of many which one we like the best. Since it is a safety app, we all unanimously decided at the end, that we were going to use red, yellow and green, since it is commonly associated with danger and safety.  
+
+![image](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/assets/60206565/4099d938-270c-4548-8048-2d52eaac2285)
+![image](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/assets/60206565/41d6fa46-b0fc-4b63-aa64-e9a043a6dab2)
+![image](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/assets/60206565/5e0c4425-4ed9-4a26-8c8a-7d25e89a8b99)
+
+The current iteration of the prototype of the app can be found in the link below. We've included some navigational aspects in the views available in the following link.
+
+[Current prototype](https://www.figma.com/proto/OKdC4N5es6NZFrymAwhuFn/GoSafe?type=design&node-id=7-9&t=9YkaUvijUJ9B34AF-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=7%3A9&mode=design)
+
+## Implemented Views
+
+### iOS
+
+### Android
+
+2. [Max 20 points] At this point you have define all the important aspects of UI/UX
+(e.g., (i) colour palette and its rationale; (ii) Fonts; (iii) choosen icons; (iv) UI
+prototype; (v) navigational patterns.). Now you have to fully apply these aspects
+and concepts into your prototype. You have to implement and show us these
+aspects in 2*X views. X is the number of members of your group.
