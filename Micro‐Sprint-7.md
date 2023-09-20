@@ -55,18 +55,23 @@ aspects in 2*X views. X is the number of members of your group.
 
 
 
-All your product backlog listed as issues on each of your repos (with the GitLab
-tool, not on the wiki), detailing the features to be developed and their respective
-deadlines. These should cover backend + frontend + analytics. The repos are
-properly organized. You are expected to create milestones and assign issues
+* All your product backlog listed as issues on each of your repos (with the GitLab tool, not on the wiki), detailing the features to be developed and their respective deadlines. 
+
+* These should cover backend + frontend + analytics. The repos are properly organized. You are expected to create milestones and assign issues
 accordingly.
-• The architectural design for the app you’ve chosen. Here, we expect the
-following:
-o Components diagram
-o Deployment diagram
-o Class diagram
-o An explanation for the rationale behind the decisions you made in the
-architecture.
+
+
+# Architectural design
+## Components diagram
+
+## Deployment diagram
+
+## Class Diagram
+
+##Rationale
+o An explanation for the rationale behind the decisions you made in the architecture.
+
+
 • Implement in code at least one architectural pattern for each platform. This
 development should follow the Gitflow Workflow. Each teammate should make a
 branch for feature and have been peer-reviewed by the others
