@@ -41,6 +41,15 @@ The current iteration of the prototype of the app can be found in the link below
 
 [Current prototype](https://www.figma.com/proto/OKdC4N5es6NZFrymAwhuFn/GoSafe?type=design&node-id=7-9&t=9YkaUvijUJ9B34AF-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=7%3A9&mode=design)
 
+## Navigational patterns
+![image](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/assets/60206565/90d9057f-6ab0-45de-adff-3456490841ae)
+
+Here's the navigation patter of the user, the usser starts in the loggin screen if he's not logged, then he can choose 4 quick travel options and his route into the map, then he has a preview of route he's going, and can start the routing process for himself.
+
+Other views available in the login screen is the registration panel, the usser registers there and can follow the user flow as intended, select a location, see the route and follow it.
+
+we have also the ! report sistem, where the user can report suspicious activity with the red exclamation button, the user can write a free handed report or deposit a premade report using the Report View.
+
 ## Implemented Views
 
 ### iOS
