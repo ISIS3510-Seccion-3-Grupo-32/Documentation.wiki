@@ -99,4 +99,8 @@ branch for feature and have been peer-reviewed by the others
 
 We've included our general backlog within [Organization > Projects > Documentation > Backlog](https://github.com/orgs/ISIS3510-Seccion-3-Grupo-32/projects/1/views/1) . However under the Repositories for iOS and Android we have some more detailed aspects that are only relevant to the inner workings of each sub-team. Specifically we are working with branches which must be peer-reviewed and when accepted are pushed to a develop branch, which then will go to the main branch, which is our production stage for this class.
 
-Our repos are divided in 
+Our repositories are the following with the following purposes
+* [Documentation](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation): contains all the wikis and the documents (pictures, pdfs, links, etc) used in the wikis
+* [Documentation](https://github.com/ISIS3510-Seccion-3-Grupo-32/Backend): Has the backend which is represntative of our analytics and our business backend services, which we chose to deploy together.
+* [safe_go_ios](https://github.com/ISIS3510-Seccion-3-Grupo-32/SafeGo_iOS): the code for the iOS app
+* [safe_go_android](https://github.com/ISIS3510-Seccion-3-Grupo-32/safe_go_android): the code for the android (flutter) app
