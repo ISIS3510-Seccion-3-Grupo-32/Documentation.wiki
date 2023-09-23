@@ -44,9 +44,7 @@ For example if we used blue, the color inspires safety too, but it'll be a lot o
 
 ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/558d9974-6caf-42d5-8a55-3b2fc6ac06bb)
 
-**Rationale:** We had 3 basic iterations of design, as related in the issue we started with a two color Blue Navy and blue palette, we then switched to a color identity trying to reflect our three colors of gridmap, then, we realized that that idea was convoluted and resulted in some crude design choices that we plainly didn't liked at all, we got some of the pastel colors and we decided three basic shades of green for buttons and deepness, also White as a main emphasis color and black for fonts and texts fields.
 
-**The color palete is good but what represent that colors? Why is it related with security?.**
 
 ## Fonts
 
