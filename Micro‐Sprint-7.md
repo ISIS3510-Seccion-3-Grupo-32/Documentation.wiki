@@ -29,6 +29,8 @@ A Context Aware System is a, it names defines, a System that contains Context Aw
 
 **Rationale:** We had 3 basic iterations of design, as related in the issue we started with a two color Blue Navy and blue palette, we then switched to a color identity trying to reflect our three colors of gridmap, then, we realized that that idea was convoluted and resulted in some crude design choices that we plainly didn't liked at all, we got some of the pastel colors and we decided three basic shades of green for buttons and deepness, also White as a main emphasis color and black for fonts and texts fields.
 
+**The color palete is good but what represent that colors? Why is it related with security?.**
+
 ## Fonts
 
 Currently in our Prototype we are using "DM Sans" as it looked and fit in with our design choices. Using bold, and normal, to differentiate importance and titles, however we are looking into using thin, extralight, light, regular, medium, semibold, bold, extrabold, and black version of DM Sans to have a broader scope and more options within the same Font. In the following image, taken from [fontpair](https://www.fontpair.co/fonts/dmsans) you can see the font.
@@ -37,16 +39,15 @@ Currently in our Prototype we are using "DM Sans" as it looked and fit in with o
 
 ## Chosen Icons
 
-Even though we still have not chosen our logo, we are currently designing various sketches of the logos, so we can democratically vote on them, and have one by the end of this sprint. Below there are two logos, which we have liked. Overall, we are using small and simple icons, reminiscent of the work done in The Noun Project, as we believe that flat design is more fitting and overall intone with the rest of our app. We are currently talking to an art student called Daniela, for she is going to help us a bit with the color theory, to make it more esthetically appeasing, since she has much more experience on the subject. The idea is to interview her on Tuesday, September 19th, so she can give us an appreciation on this aspect. 
+We have now chosen our Logo. We went through several prototypes that can be seen below, and based them on what we though gave through our value proposal plus the color palette we've chosen. We've focused on small and simple icons, that are reminiscent of the work done in The Noun Project, as we believe that flat design is more fitting and overall intone with the rest of our app. We also worked with an Art Student, Daniela, who we sat down with and discussed proposal with, focusing on the color theory behind our choices and making aesthetically appealing.
 
 ![logo2](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS6/SafeGo.png)
 
 ![logo](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS6/logo.jpeg)
 
-Finally we decided to have a logo that defines out color schema (the colors of the heatmap) it shows a grid of a map and shows in flat design the spirit of out app, that's helping you to be safe as you traverse Bogotá.
+The final Logo we've chosen can be found below. It is based on mixing the concept of a map and a shield. The shield with its grey color is based on Medieval Knights who used shields and defended the innocent. We wanted to bring forward this concept, which is why we used the shield of grey with the app within, where the app represents our users. Specifically, we used the map with our user location and the colors of the heat map used within the app. This heat maps shows the relative safety or unsafety of a zone.
 
 ![logo3](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/b7082ff3-8ada-4e24-a653-bfc87c326fbc)
-
 
 
 ## UI Prototype and Navigational Patterns
