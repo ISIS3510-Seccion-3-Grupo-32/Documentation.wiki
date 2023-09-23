@@ -115,17 +115,9 @@ We choosed using a Facade Pattern because we wanted to have a Backend that's int
 Also we want to make sure that the Microsystems of the App are not operational in just one app, we want both to be totally homogeneus in the amount of data they got and for that reason we want a have them build in the backend, briging information to a Facade that it's going to retrieve all the info the APP needs to work.
 
 ## Class Diagram
-
-We chose this class diagram because...
-
 ![Class Diagram](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Fotos%20e%20Imagenes/SafeGo.png?raw=true)
 
-
-
-
-• Implement in code at least one architectural pattern for each platform. This
-development should follow the Gitflow Workflow. Each teammate should make a
-branch for feature and have been peer-reviewed by the others
+This class diagram represents the way our backend will deal with providing the solution for our app. It consists of two main, interconencted, parts, the first is regarding reports while the latter is about the trips. For the first one, reports is a single class from which two types of reports exist, the Police Reports and the User Reports. The Police Reports are, as the name says, reports generated from police databases through a Data Factory. Meanwhile the User Reports are created by specific users and are later classified by an internal model based on the description. On the other side the users have their trips, and each trip consists of a start point, and and end point, and a path to from start to end. To do this we used streets with a graph logic, so that we could implement graph-theory and algorithms to create the paths. Moreover, by using the street with an association to the crimes reported we can generate an associated risk score for each street thus helping us create safe paths for our users.
 
 # Final Remarks
 
