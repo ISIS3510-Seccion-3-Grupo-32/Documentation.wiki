@@ -29,6 +29,11 @@ Even though we still have not chosen our logo, we are currently designing variou
 
 ![logo](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS6/logo.jpeg)
 
+Finally we decided to have a logo that defines out color schema (the colors of the heatmap) it shows a grid of a map and shows in flat design the spirit of out app, that's helping you to be safe as you traverse Bogotá.
+
+![logo3](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/b7082ff3-8ada-4e24-a653-bfc87c326fbc)
+
+
 
 ## UI Prototype and Navigational Patterns
 
