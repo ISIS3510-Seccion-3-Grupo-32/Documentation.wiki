@@ -27,6 +27,23 @@ A Context Aware System is a, it names defines, a System that contains Context Aw
 ## Color Palette
 ![colors](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS6/colors.jpeg)
 
+We used this colors because they adapt better to the schema, also are colors that are easily transparent and dont cover important information of the map when you put them over it.
+
+we chose for the app a basic 3 color scheme using White - Green - Black and their Shades to provide a simplistic but substancial color pallete that brings safety.
+
+According to the Omega Industrial Safety Report about Color Schemes in emergencies.
+
+_"Today, the color green is often associated with safety and is used to direct people. Because it is not as “intrusive” as the color red or yellow, it has the ability to blend in while still being recognizable. In industrial facilities, green is often used to designate safe areas and first-aid equipment."_ (Omega Industrial Safety Blog [Recovered From The Internet](https://www.omegaindl.com/blog/psychology-safety-colors/#:~:text=Today%2C%20the%20color%20green%20is,areas%20and%20first-aid%20equipment.)
+
+![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/3b857787-4b0f-4321-b492-53a8025de9a7)
+
+Also Green is in the opossite expectrum of the colors than red, that's why they are easy to differenciate from each other, so having this espectrum of colors give a sensation of safety without being shocking for the user by using a lot of colors.
+
+For example if we used blue, the color inspires safety too, but it'll be a lot of colors in a single panel, and it wouldn't provide an smooth experience for the user.
+
+
+![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/558d9974-6caf-42d5-8a55-3b2fc6ac06bb)
+
 **Rationale:** We had 3 basic iterations of design, as related in the issue we started with a two color Blue Navy and blue palette, we then switched to a color identity trying to reflect our three colors of gridmap, then, we realized that that idea was convoluted and resulted in some crude design choices that we plainly didn't liked at all, we got some of the pastel colors and we decided three basic shades of green for buttons and deepness, also White as a main emphasis color and black for fonts and texts fields.
 
 **The color palete is good but what represent that colors? Why is it related with security?.**
