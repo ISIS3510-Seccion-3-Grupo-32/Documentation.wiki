@@ -4,11 +4,20 @@ Our app, SafeGo, offers a unique solution to solve the pain point of navigating 
 
 "Your safety is our priority."
 
-**Smart Features:** The Smart Features are those that improve our users experience (UX) with some automation and are data driven, utilizing Machine Learning or some elements of Artificial Intelligence (AI). For SafeGo, we will ideally contain several smart features but there is one we'd like to highlight as the most important for our users and the main added value for our app.
+##Smart Features
+The Smart Features are those that improve our users experience (UX) with some automation and are data driven, utilizing Machine Learning or some elements of Artificial Intelligence (AI). For SafeGo, we will ideally contain several smart features but there is one we'd like to highlight as the most important for our users and the main added value for our app.
+
 >> Dynamic Path Recommendation, this means that the Path recommended for each of our users itinerary is updated and created automatically based on the most recent data available. This means that a path from Point A to Point B might differ between days, due to new reports or other new data points taken into account.
 
-**Context Aware System:** The added value for our users from our context aware system allows the Path to be made based on the direction they are walking and where they are, by using the Sensors of location and Gyroscope for direction
+##Context Aware System
+A Context Aware System is a, it names defines, a System that contains Context Aware Features. These features are focused on reacting to changes in the context, these changes are interpreted from different sensors and are showcased through actuatores like the GUI. Some of these Features are the following
 
+>> When the light sensors of the phone detect a change in the brightness the App will change its look to dark mode or light as necessary, to facilitate the user's reading and understanding on the GUI.
+
+>> When we sense movement in the 
+
+
+The added value for our users from our context aware system allows the Path to be made based on the direction they are walking and where they are, by using the Sensors of location and Gyroscope for direction
 # Prototype Design
 ## Color Palette
 ![colors](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/MS6/colors.jpeg)
