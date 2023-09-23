@@ -96,7 +96,7 @@ The following are the Android working in a video: [Android Video](https://www.yo
 
 
 # Architectural design
-## Components Diagram
+## Deployment Diagram
 
 ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/94789510-061b-4687-92ef-9ee789ab5d80)
 We started gathering all the information we could from the DV map and added al the databases that are important for us, after that we defined 3 principal services for the Backend, The business Logic, The Data Factory and The Analythics, The Business Logic in charge of making persistance of the Data of the users, making sure that the user follows the constains that the bussiness needs, The Data Factory it's in charge of processing information that comes from the app and the users interaction, for example if an user takes a longer route constantly we want the Data Factory to bring that information to the Analythics. 
@@ -106,11 +106,13 @@ The Analythics take all the information in the Databases and produces different 
 
 We firstly recover all the information we collected from the databases 
 
-## Deployment Diagram
+## Components Diagram
 
-PICTURE
+![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/d74e9e6d-4813-4841-be4e-760f6d06e669)
 
-For the deployment diagram we chose this because of several reasons...
+We choosed using a Facade Pattern because we wanted to have a Backend that's integral and have atomic services that work for both apps, using all the data in just one place, trying to focusing all the data for both, because we know that the data we are going to manage it's important, they are reports from the police and it's true that every user should see the same app in real time.
+
+Also we want to make sure that the Microsystems of the App are not operational in just one app, we want both to be totally homogeneus in the amount of data they got and for that reason we want a have them build in the backend, briging information to a Facade that it's going to retrieve all the info the APP needs to work.
 
 ## Class Diagram
 
