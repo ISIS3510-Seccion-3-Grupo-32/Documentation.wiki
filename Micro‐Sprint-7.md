@@ -74,21 +74,10 @@ we have also the ! report sistem, where the user can report suspicious activity 
 ## Implemented Views
 
 ### iOS
+The following are the iOS views:
 
 ### Android
-
-2. [Max 20 points] At this point you have define all the important aspects of UI/UX
-(e.g., (i) colour palette and its rationale; (ii) Fonts; (iii) choosen icons; (iv) UI
-prototype; (v) navigational patterns.). Now you have to fully apply these aspects
-and concepts into your prototype. You have to implement and show us these
-aspects in 2*X views. X is the number of members of your group.
-
-
-
-* All your product backlog listed as issues on each of your repos (with the GitLab tool, not on the wiki), detailing the features to be developed and their respective deadlines. 
-
-* These should cover backend + frontend + analytics. The repos are properly organized. You are expected to create milestones and assign issues
-accordingly.
+The following are the Android views:
 
 
 # Architectural design
@@ -105,3 +94,9 @@ o An explanation for the rationale behind the decisions you made in the architec
 • Implement in code at least one architectural pattern for each platform. This
 development should follow the Gitflow Workflow. Each teammate should make a
 branch for feature and have been peer-reviewed by the others
+
+# Final Remarks
+
+We've included our general backlog within [Organization > Projects > Documentation > Backlog](https://github.com/orgs/ISIS3510-Seccion-3-Grupo-32/projects/1/views/1) . However under the Repositories for iOS and Android we have some more detailed aspects that are only relevant to the inner workings of each sub-team. Specifically we are working with branches which must be peer-reviewed and when accepted are pushed to a develop branch, which then will go to the main branch, which is our production stage for this class.
+
+Our repos are divided in 
