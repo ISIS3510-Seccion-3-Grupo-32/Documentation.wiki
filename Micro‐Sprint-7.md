@@ -4,9 +4,10 @@ Our app, SafeGo, offers a unique solution to solve the pain point of navigating 
 
 "Your safety is our priority."
 
-Smart Features: In our case the main Smart Feature that gives our users value is the path making which improves the recommended route to our users automatically based on our safety data.
+**Smart Features:** The Smart Features are those that improve our users experience (UX) with some automation and are data driven, utilizing Machine Learning or some elements of Artificial Intelligence (AI). For SafeGo, we will ideally contain several smart features but there is one we'd like to highlight as the most important for our users and the main added value for our app.
+>> Dynamic Path Recommendation, this means that the Path recommended for each of our users itinerary is updated and created automatically based on the most recent data available. This means that a path from Point A to Point B might differ between days, due to new reports or other new data points taken into account.
 
-Context Aware System: The added value for our users from our context aware system allows the Path to be made based on the direction they are walking and where they are, by using the Sensors of location and Gyroscope for direction
+**Context Aware System:** The added value for our users from our context aware system allows the Path to be made based on the direction they are walking and where they are, by using the Sensors of location and Gyroscope for direction
 
 # Prototype Design
 ## Color Palette
