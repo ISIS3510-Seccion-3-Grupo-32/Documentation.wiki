@@ -128,15 +128,3 @@ Our repositories are the following with the following purposes
 * [Documentation](https://github.com/ISIS3510-Seccion-3-Grupo-32/Backend): Has the backend which is represntative of our analytics and our business backend services, which we chose to deploy together.
 * [safe_go_ios](https://github.com/ISIS3510-Seccion-3-Grupo-32/SafeGo_iOS): the code for the iOS app
 * [safe_go_android](https://github.com/ISIS3510-Seccion-3-Grupo-32/safe_go_android): the code for the android (flutter) app
-
-
-
-
-
-
-
-
-
-
-IOS CONTINGENCY VIDEO
-https://youtu.be/8kVvAiaWw4g
