@@ -89,7 +89,7 @@ we have also the ! report sistem, where the user can report suspicious activity 
 ## Implemented Views
 
 ### iOS
-The following is the iOS app working in a video: [iOS Video]()
+The following is the iOS app working in a video: [iOS Video](https://youtu.be/8kVvAiaWw4g?si=-zYtDf1eLgfEXYnI)
 
 ### Android
 The following are the Android working in a video: [Android Video](https://www.youtube.com/watch?v=uuuXvxO7ZRk)
