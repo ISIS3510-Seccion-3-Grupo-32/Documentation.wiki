@@ -74,21 +74,29 @@ we have also the ! report sistem, where the user can report suspicious activity 
 ## Implemented Views
 
 ### iOS
-The following are the iOS views:
+The following are the iOS views as pictures, but the following video shows the functionality:
 
 ### Android
-The following are the Android views:
+The following are the Android as pictures, but the following video shows the functionality::
 
 
 # Architectural design
 ## Components Diagram
+PICTURE
+
+The components diagram is structured in that way because...
 
 ## Deployment Diagram
 
+PICTURE
+
+For the deployment diagram we chose this because of several reasons...
+
 ## Class Diagram
 
-## Rationale
-o An explanation for the rationale behind the decisions you made in the architecture.
+We chose this class diagram because...
+
+
 
 
 • Implement in code at least one architectural pattern for each platform. This
