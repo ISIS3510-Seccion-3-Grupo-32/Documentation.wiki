@@ -118,6 +118,8 @@ Also we want to make sure that the Microsystems of the App are not operational i
 
 We chose this class diagram because...
 
+![Class Diagram](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Fotos%20e%20Imagenes/SafeGo.png?raw=true)
+
 
 
 
