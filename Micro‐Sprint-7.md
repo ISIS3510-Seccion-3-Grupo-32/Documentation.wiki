@@ -92,14 +92,19 @@ we have also the ! report sistem, where the user can report suspicious activity 
 The following are the iOS views as pictures, but the following video shows the functionality:
 
 ### Android
-The following are the Android as pictures, but the following video shows the functionality::
+The following are the Android working in a video: [Android Video](https://www.youtube.com/watch?v=uuuXvxO7ZRk)
 
 
 # Architectural design
 ## Components Diagram
-PICTURE
 
-The components diagram is structured in that way because...
+![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/94789510-061b-4687-92ef-9ee789ab5d80)
+We started gathering all the information we could from the DV map and added al the databases that are important for us, after that we defined 3 principal services for the Backend, The business Logic, The Data Factory and The Analythics, The Business Logic in charge of making persistance of the Data of the users, making sure that the user follows the constains that the bussiness needs, The Data Factory it's in charge of processing information that comes from the app and the users interaction, for example if an user takes a longer route constantly we want the Data Factory to bring that information to the Analythics. 
+
+The Analythics take all the information in the Databases and produces different types of products that are usefull, report resumes, Clouds of Works (like the ones made in a Menti) Patterns in ussers behavior, and other metrics that are usefull for us to improve the app.
+
+
+We firstly recover all the information we collected from the databases 
 
 ## Deployment Diagram
 
