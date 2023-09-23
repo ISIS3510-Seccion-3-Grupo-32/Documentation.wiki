@@ -4,7 +4,7 @@ Our app, SafeGo, offers a unique solution to solve the pain point of navigating 
 
 "Your safety is our priority."
 
-##Smart Features
+## Smart Features
 The Smart Features are those that improve our users experience (UX) with some automation and are data driven, utilizing Machine Learning or some elements of Artificial Intelligence (AI). For SafeGo, we will ideally contain several smart features but there are a few we'd like to highlight as the most important for our users and the main added value for our app.
 
 >> Dynamic Path Recommendation: The Path recommended for each of our users itinerary is updated and created automatically based on the most recent data available. This means that a path from Point A to Point B might differ between days, due to new reports or other new data points taken into account.
@@ -13,7 +13,7 @@ The Smart Features are those that improve our users experience (UX) with some au
 
 >> Safety Sharing: The users will automatically broadcast their location, within the app, to their safety contacts so that those contacts may track them through the app. This is done automatically and the app will generate alerts or warning to the contacts when it detected the users patters aren't matching safe ones or their usual ones, such as taking too long in certain spots or deviating from the recommended route.
 
-##Context Aware System
+## Context Aware System
 A Context Aware System is a, it names defines, a System that contains Context Aware Features. These features are focused on reacting to changes in the context, these changes are interpreted from different sensors and are showcased through actuators like the GUI. Some of these Features are the following
 
 >> When the light sensors of the phone detect a change in the brightness the App will change its look to dark mode or light as necessary, to facilitate the user's reading and understanding on the GUI.
