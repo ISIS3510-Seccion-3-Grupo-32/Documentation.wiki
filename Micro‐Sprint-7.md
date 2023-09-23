@@ -119,6 +119,10 @@ Also we want to make sure that the Microsystems of the App are not operational i
 
 This class diagram represents the way our backend will deal with providing the solution for our app. It consists of two main, interconencted, parts, the first is regarding reports while the latter is about the trips. For the first one, reports is a single class from which two types of reports exist, the Police Reports and the User Reports. The Police Reports are, as the name says, reports generated from police databases through a Data Factory. Meanwhile the User Reports are created by specific users and are later classified by an internal model based on the description. On the other side the users have their trips, and each trip consists of a start point, and and end point, and a path to from start to end. To do this we used streets with a graph logic, so that we could implement graph-theory and algorithms to create the paths. Moreover, by using the street with an association to the crimes reported we can generate an associated risk score for each street thus helping us create safe paths for our users.
 
+## Patterns
+
+For the iOS repository we utilized the Model View ViewModel [MVVM] as it is the most suited for the problem due to its responsiveness and ease of implementation.
+
 # Final Remarks
 
 We've included our general backlog within [Organization > Projects > Documentation > Backlog](https://github.com/orgs/ISIS3510-Seccion-3-Grupo-32/projects/1/views/1) . However under the Repositories for iOS and Android we have some more detailed aspects that are only relevant to the inner workings of each sub-team. Specifically we are working with branches which must be peer-reviewed and when accepted are pushed to a develop branch, which then will go to the main branch, which is our production stage for this class.
