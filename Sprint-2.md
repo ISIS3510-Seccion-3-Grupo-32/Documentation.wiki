@@ -1,5 +1,7 @@
 # Implemented Business Questions
 
+We need 6 Business Questions implemented.
+
 * Question
 Implementation
 
@@ -17,6 +19,7 @@ PICTURE
 ## Rationale
 
 # Architectural Design
+We need at least 6 implemented
 ## Architecture Patterns
 
 Diagrams
@@ -33,9 +36,13 @@ Decorator??
 
 # List of Implemented Features
 
-* Impl 1
-* Impl 2
-* Impl 3
+* functionality that uses at least one sensor in the phone.
+* functionality that answers type 2 questions.
+* functionality that is context aware.
+* functionality that is considered smart features.
+* functionality that allows users authentication.
+* functionality that uses external services. (One functionality different form
+authentication should be connected to the backend).
 
 # Ethics Component
 
