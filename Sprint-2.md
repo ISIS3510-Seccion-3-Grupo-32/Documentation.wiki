@@ -3,6 +3,7 @@
 We need 6 Business Questions implemented.
 
 * Type 2 Question: How many days, on average, pass between user-reported safety concerns on specific routes?
+
 we did it by making a map with pop u[p....
 
 * Question
