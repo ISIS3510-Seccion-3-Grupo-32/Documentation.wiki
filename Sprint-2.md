@@ -32,18 +32,30 @@ For iOS we implemented it by creating classes ViewModel and Views separately, wh
 ![mvvm2](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/ios_mvvm_2.png)
 
 
+For Android we chose MVVM pattern too and as we show in the following model we gathered our design patterns folowing the Architecture Pattern
+![Modelo Componentes - Design Patterns Android (1)](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/c1ee8491-4c69-4412-90e1-0a0ec0f1cf48)
+
 ## Design Patterns
 
 We used the following design pattern:
-* Observer
+
 * Decorators 
 * Sigleton
-* Facade
 
+* Observer
 The observer is a behavioral design pattern which lets "define a subscription mechanism to notify multiple objects about any events that happen to the object they’re observing (Guru)." This helps define a one - to - many dependacy between objects. 
 > https://refactoring.guru/design-patterns/observer
 
 
+* Facade
+In Android we used facade to manage the reports of the events that were hapenning in the city, we did it because we want to notify the reports in an atomic form and we want to avoid collisions between reports, using only one subsistem to add the info to the database, we did it like that because the reports that we are developing are prescripted and have clear and premade subjects, so we dont have to process any words or inputs from the user.
+
+![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/a6db948c-e66d-463c-b0c8-70f0e2657e41)
+
+Our facade its importing all the subsistems that send the information to the Firebase, the subsystem its only accesible from the facade and it's used when the user sends a premade report.
+![Imagen de WhatsApp 2023-10-03 a las 17 23 56_91fd5b67](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/9a977702-d938-4d8a-b21d-3fef58176477)
+
+![Imagen de WhatsApp 2023-10-03 a las 17 24 43_6a55f156](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/6aad9a83-f715-4c84-af33-e645ab5b262d)
 
 
 # List of Implemented Features
