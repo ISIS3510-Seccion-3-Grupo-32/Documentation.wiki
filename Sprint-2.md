@@ -23,7 +23,12 @@ PICTURE
 We need at least 6 implemented
 ## Architecture Patterns
 
-For iOS and Android we used the Model View Viewmodel (MVVM) architecutral pattern, as we believe it is the most suited for our needs.
+For iOS and Android we used the Model View Viewmodel (MVVM) architectural pattern, as we believe it is the most suited for our needs. In the reading the model is the following picture. The MVVM is a presenter with embedded data, which allows the use of an an abstraction of the View in the Viewmodel. What this allows in using commands/methods of the view, and having a two-way communication from Viewmodel to Model and vice versa.
+
+![mvvm_Model](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/mvvm.png)
+
+For iOS we implemented it, and we can see this by 
+
 
 ## Design Patterns
 
