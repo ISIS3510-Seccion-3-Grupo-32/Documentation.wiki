@@ -1,16 +1,10 @@
 # Implemented Business Questions
 
-We need 6 Business Questions implemented.
-
-* Type 2 Question: How many days, on average, pass between user-reported safety concerns on specific routes?
+* **Type 2 Question: How many days, on average, pass between user-reported safety concerns on specific routes?**
 
 Data is showed in a pop up when the user clicks on the street. An image of that is shown below: 
 
-* Question
-Implementation
 
-* Question
-Implementation
 
 # Analytics Pipeline
 ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/d74e9e6d-4813-4841-be4e-760f6d06e669)
