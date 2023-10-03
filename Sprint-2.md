@@ -48,6 +48,7 @@ The observer is a behavioral design pattern which lets "define a subscription me
 
 
 * Facade
+
 In Android we used facade to manage the reports of the events that were hapenning in the city, we did it because we want to notify the reports in an atomic form and we want to avoid collisions between reports, using only one subsistem to add the info to the database, we did it like that because the reports that we are developing are prescripted and have clear and premade subjects, so we dont have to process any words or inputs from the user.
 
 ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/a6db948c-e66d-463c-b0c8-70f0e2657e41)
