@@ -13,7 +13,11 @@ Implementation
 Implementation
 
 # Analytics Pipeline
-## Diagram
+![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/d74e9e6d-4813-4841-be4e-760f6d06e669)
+
+We choosed using a Facade Pattern because we wanted to have a Backend that's integral and have atomic services that work for both apps, using all the data in just one place, trying to focusing all the data for both, because we know that the data we are going to manage it's important, they are reports from the police and it's true that every user should see the same app in real time.
+
+Also we want to make sure that the Microsystems of the App are not operational in just one app, we want both to be totally homogeneus in the amount of data they got and for that reason we want a have them build in the backend, briging information to a Facade that it's going to retrieve all the info the APP needs to work.
 
 PICTURE
 
