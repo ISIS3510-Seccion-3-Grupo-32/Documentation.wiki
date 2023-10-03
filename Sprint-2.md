@@ -66,4 +66,4 @@ For our work flow we used the Github Project for which we worked with one for ea
 * [Documentation Backlog](https://github.com/orgs/ISIS3510-Seccion-3-Grupo-32/projects/1)
 * [iOS Backlog](https://github.com/orgs/ISIS3510-Seccion-3-Grupo-32/projects/5)
 * [Android Backlog](https://github.com/orgs/ISIS3510-Seccion-3-Grupo-32/projects/6/views/1)
-* [https://github.com/orgs/ISIS3510-Seccion-3-Grupo-32/projects/3](Backend Backlog)
+* [Backend Backlog](https://github.com/orgs/ISIS3510-Seccion-3-Grupo-32/projects/3)
