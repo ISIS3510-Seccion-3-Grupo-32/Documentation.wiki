@@ -46,6 +46,10 @@ We used the following design pattern:
 * Sigleton
 * Facade
 
+The observer is a behavioral design pattern which lets "define a subscription mechanism to notify multiple objects about any events that happen to the object they’re observing (Guru)." This helps define a one - to - many dependacy between objects. 
+> https://refactoring.guru/design-patterns/observer
+
+
 
 
 # List of Implemented Features
