@@ -23,10 +23,7 @@ PICTURE
 We need at least 6 implemented
 ## Architecture Patterns
 
-Diagrams
-
-MVVM
-
+For iOS and Android we used the Model View Viewmodel (MVVM) architecutral pattern, as we believe it is the most suited for our needs.
 
 ## Design Patterns
 
