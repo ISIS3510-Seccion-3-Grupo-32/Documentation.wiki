@@ -63,3 +63,9 @@ authentication should be connected to the backend).
 Link to video
 
 # Final Remarks
+
+For our work flow we used the Github Project for which we worked with one for each Repository, corresponding to the tasks needed within each one. These are:
+* [Documentation Backlog](https://github.com/orgs/ISIS3510-Seccion-3-Grupo-32/projects/1)
+* [iOS Backlog](https://github.com/orgs/ISIS3510-Seccion-3-Grupo-32/projects/5)
+* [Android Backlog](https://github.com/orgs/ISIS3510-Seccion-3-Grupo-32/projects/6/views/1)
+* [https://github.com/orgs/ISIS3510-Seccion-3-Grupo-32/projects/3](Backend Backlog)
