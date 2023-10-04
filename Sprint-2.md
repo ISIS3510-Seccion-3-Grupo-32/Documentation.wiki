@@ -39,6 +39,8 @@ For iOS we implemented it by creating classes ViewModel and Views separately, wh
 ![mvvm1](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/ios_mvvm_1.png)
 ![mvvm2](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/ios_mvvm_2.png)
 
+![mvvmios](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/MVVM_ios.drawio.png)
+
 Android Class Diagram:
 In this Diagram, we can appreciate the design patterns implemented, to be explained below:
 ![Modelo Componentes - Design Patterns Android (2)](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/5710c9bc-5781-4f5c-a655-ce0d88dc0c06)
