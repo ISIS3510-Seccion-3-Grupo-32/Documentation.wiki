@@ -42,9 +42,13 @@ In this Diagram, we can appreciate the design patterns implemented, to be explai
 ![Modelo Componentes - Design Patterns Android (2)](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/5710c9bc-5781-4f5c-a655-ce0d88dc0c06)
 
 In terms of the Architectural patterns, for Android we chose MVVM pattern too.\n
+
 <img width="476" alt="image" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/f599ee99-cc61-4bb5-9b7c-559a59151f76">
-Here we can see the implementation of the communication inside a View, where it uses the Provider to ensure that the communication follows de MVVM design pattern, binding the ViewModel, but without making a direct request.\n
+
+Here we can see the implementation of the communication inside a View, where it uses the Provider to ensure that the communication follows de MVVM design pattern, binding the ViewModel, but without making a direct request.
+
 <img width="519" alt="image" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/c02e3073-03e9-484f-b883-7c1bef34c76f">
+
 In this image it is possible to appreciate the definition of a ViewModel, extending ChangeNotifier that allows to ViewModel to notify the Views of the changes, without having a direct communication, using the NotifyListener dart function. (Line 36)
 
 
