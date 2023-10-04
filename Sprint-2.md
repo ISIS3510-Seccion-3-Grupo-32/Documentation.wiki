@@ -102,7 +102,7 @@ authentication should be connected to the backend).
 
 # Ethics Component
 
-Link to video
+[Link to Video](https://youtu.be/wmER_yIAbvY)
 
 # Final Remarks
 
