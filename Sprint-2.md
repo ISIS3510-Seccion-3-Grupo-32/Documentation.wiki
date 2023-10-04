@@ -14,7 +14,9 @@ We implemented the following business questions that we had established in the p
 
 * **Type 2 Question: Which streets have the highest rate of crime classified as felonies?**
 
-* **Type 3 Question: What is the distance between the user and the closest report made in the last day?**
+* **Type* Question: What is the distance between the user and the closest report made in the last day?**
+Implementation:
+![Imagen de WhatsApp 2023-10-03 a las 21 12 50_58b279ec](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/ab73974a-7331-459c-9a6d-a9d66e8e9f2f)
 
 # Analytics Pipeline
 For our Backend, which contains both Business and Analytics, we needed to make a single one for both apps. Which is why we used the Facade Pattern because as it allows it to be integral and atomic services that work for both apps. It allows us to use all the data in just one place, and aggregating data from both Apps which is needed for our functions. Similarly, the micro systems are operational and useful for both, allowing for less work and more homogeneous in the services provided to the users, regardless of device used. This means our backend's deployment, to follow the pattern, looks like this:
