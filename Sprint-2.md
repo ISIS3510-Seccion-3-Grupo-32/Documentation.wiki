@@ -6,7 +6,7 @@ For our Business Questions, according to what we discuss in class, we implemente
 
 * **Type 2:** Which streets have the highest rate of crime classified as felonies?
 
-**Type 3:** Are users requesting any specific features that we haven't implemented?
+* **Type 3:** Are users requesting any specific features that we haven't implemented?
 
 For this we have included a PQRS form, within the App there is link to this form. Therein through the Suggestions users can request specific features that they might need. This way we can compile their requests and recognize if they are requesting features, and if so, which ones. The following is an example of what the forms looks like with one sample answer from the developers side.
 
