@@ -100,6 +100,8 @@ Our facade its importing all the subsistems that send the information to the Fir
 * functionality that uses external services. (One functionality different form
 authentication should be connected to the backend).
 
+We implemented both authentication and registration
+
 # Ethics Component
 
 [Link to Video](https://youtu.be/wmER_yIAbvY)
