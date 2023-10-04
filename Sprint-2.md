@@ -117,6 +117,9 @@ Our facade its importing all the subsistems that send the information to the Fir
 
 ![Imagen de WhatsApp 2023-10-03 a las 17 24 43_6a55f156](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/6aad9a83-f715-4c84-af33-e645ab5b262d)
 
+## Factory
+
+This is a factory patter because the ButtonFactory struct encapsulates the creation of SGButtonLR instances by offering a static method, createButton(title:action:). This method abstracts the details of how the SGButtonLR is created, allowing the consumer to request a new button instance by providing a title and an action closure. This separation of concerns and centralization of creation logic align with the factory pattern's principles, promoting code organization, reusability, and maintainability.
 
 # List of Implemented Features
 
