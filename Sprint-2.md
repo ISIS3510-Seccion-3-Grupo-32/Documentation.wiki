@@ -6,6 +6,8 @@ For our Business Questions, according to what we discuss in class, we implemente
 
 For our Analytics Persona we've developed a view for the number of occurrences of different types of crimes. This is generated from the descriptions of users of their crime, is processed and from there our model classifies it a type of crime based on the categories.
 
+![bq](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/bq.jpeg)
+
 * **Type 3:** Are users requesting any specific features that we haven't implemented?
 
 For this we have included a PQRS form, within the App there is link to this form. Therein through the Suggestions users can request specific features that they might need. This way we can compile their requests and recognize if they are requesting features, and if so, which ones. The following is an example of what the forms looks like with one sample answer from the developers side.
