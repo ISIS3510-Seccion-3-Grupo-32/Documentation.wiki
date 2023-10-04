@@ -93,13 +93,15 @@ Our facade its importing all the subsistems that send the information to the Fir
 
 # List of Implemented Features
 
-* functionality that uses at least one sensor in the phone.
-* functionality that answers type 2 questions.
-* functionality that is context aware.
-* functionality that is considered smart features.
-* functionality that allows users authentication.
-* functionality that uses external services. (One functionality different form
-authentication should be connected to the backend).
+## Feature with a Sensor
+
+## Feature that Solves Type 2 Questions
+
+## Context Aware Feature
+
+## Smart Feature
+
+## User Authentication Feature
 
 We implemented both authentication and registration. 
 In both Android and IOS we have a view where the user is able to authenticate themselves before using the other functionalities of the app. Below, both the IOS and the Android view can be seen respectively. 
@@ -112,6 +114,9 @@ As it has been mentioned previously, we first designed the views in figma, and c
 
 ![IOS Registration View](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/Registration.jpeg)
 
+
+
+## Feature with External Service
 
 
 # Ethics Component
