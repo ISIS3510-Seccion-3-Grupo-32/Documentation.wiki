@@ -1,6 +1,6 @@
 # Implemented Business Questions
 
-We implemented the following business questions that we had established in the previous sprint:
+For our Business Questions, according to what we discuss in class, we implemented some of them on our own without any third parties, and others we used support on third parties. In total, these sum up over the required ones, however as the Firebase based ones are simpler to implement, we will focus on explaining and showing our non-Firebase ones first, and afterwards the different parts of the Analytics Dashboard that help us answer more Business Questions. First and most importantly are the following self-implemented Business Questions:
 
 * **Type 2:** In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) is the crime classified?
 
@@ -11,6 +11,9 @@ We implemented the following business questions that we had established in the p
 Implementation:
 
 ![Imagen de WhatsApp 2023-10-03 a las 21 12 50_58b279ec](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/ab73974a-7331-459c-9a6d-a9d66e8e9f2f)
+
+Secondly are the Business Questions implemented with the help of Firebase:
+
 
 # Analytics Pipeline
 For our Backend, which contains both Business and Analytics, we needed to make a single one for both apps. Which is why we used the Facade Pattern because as it allows it to be integral and atomic services that work for both apps. It allows us to use all the data in just one place, and aggregating data from both Apps which is needed for our functions. Similarly, the micro systems are operational and useful for both, allowing for less work and more homogeneous in the services provided to the users, regardless of device used. This means our backend's deployment, to follow the pattern, looks like this:
