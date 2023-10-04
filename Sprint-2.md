@@ -19,7 +19,8 @@ For our Backend, which contains both Business and Analytics, we needed to make a
 
 In regards to our specific analytics pipelines we used the crashlytics from Fireblocks and created our own.
 
-## Rationale
+RATIONALE
+
 
 # Architectural Design
 
