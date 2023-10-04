@@ -26,10 +26,11 @@ Utilizing Firebase they can show a graph for average time of interaction in the 
 
 ![bqt2](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/BQ_T2_avg_time.png)
 
+* **Type 3:** Which core functionality is being used in average less than 10 times in a week by the users?
 
-* **Type 3:** Which is the least used core functionality? How many times is it being used?
+* **Type 3:** Which is the least used core functionality? How many times is it being used in a week?
 
-For this we also employed the Firebase analytics, where we can visualize the number of events for each event type, this allows us to recognize what is being used least and how much it is. This also means that as new core features are developed and added we can include them to our analytics.
+For both of these we also employed the Firebase analytics, where we can visualize the number of events for each event type, this allows us to recognize what is being used least and how much it is, and also which are being used less than 10 times a week on average. This also means that as new core features are developed and added we can include them to our analytics. And similarly, we can shift our time scale to specific weeks to visualize the average usage by users of functionalities
 
 ![bq3mostused](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/BQ3_most_used.png)
 
