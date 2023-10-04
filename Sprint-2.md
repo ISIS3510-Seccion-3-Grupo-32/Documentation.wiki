@@ -42,10 +42,9 @@ For iOS we implemented it by creating classes ViewModel and Views separately, wh
 ![mvvmios](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/MVVM_ios.drawio.png)
 
 Android Class Diagram:
-In this Diagram, we can appreciate the design patterns implemented, to be explained below:
-![Modelo Componentes - Design Patterns Android (2)](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/5710c9bc-5781-4f5c-a655-ce0d88dc0c06)
+In this Diagram, we can appreciate the design patterns implemented, which is MVVM as well:
 
-In terms of the Architectural patterns, for Android we chose MVVM pattern too.\n
+![Modelo Componentes - Design Patterns Android (2)](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/5710c9bc-5781-4f5c-a655-ce0d88dc0c06)
 
 <img width="476" alt="image" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/f599ee99-cc61-4bb5-9b7c-559a59151f76">
 
@@ -53,7 +52,7 @@ Here we can see the implementation of the communication inside a View, where it 
 
 <img width="519" alt="image" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/c02e3073-03e9-484f-b883-7c1bef34c76f">
 
-In this image it is possible to appreciate the definition of a ViewModel, extending ChangeNotifier that allows to ViewModel to notify the Views of the changes, without having a direct communication, using the NotifyListener dart function. (Line 36)
+In this image it is possible to see a ViewModel, extending ChangeNotifier that allows to ViewModel to notify the Views of the changes, without having a direct communication, using the NotifyListener dart function. (Line 36)
 
 
 
