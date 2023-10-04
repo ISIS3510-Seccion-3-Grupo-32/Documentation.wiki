@@ -10,6 +10,9 @@
 
 Data is showed in a pop up when the user clicks on the street. An image of that is shown below: 
 
+* **Type 2 Question: In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) is the crime classified?**
+
+* **Type 2 Question: Which streets have the highest rate of crime classified as felonies?**
 
 
 # Analytics Pipeline
