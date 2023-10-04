@@ -41,9 +41,13 @@ For iOS we implemented it by creating classes ViewModel and Views separately, wh
 
 
 For Android we chose MVVM pattern too and as we show in the following model we gathered our design patterns folowing the Architecture Pattern
-![Modelo Componentes - Design Patterns Android (1)](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/c1ee8491-4c69-4412-90e1-0a0ec0f1cf48)
+
+![Modelo Componentes - Design Patterns Android (2)](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/5710c9bc-5781-4f5c-a655-ce0d88dc0c06)
+
 
 ## Design Patterns
+
+
 
 We used the following design pattern:
 
