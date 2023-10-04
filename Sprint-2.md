@@ -55,11 +55,16 @@ We used the following design pattern:
 In Android we defined a singleton class for managing authentication, as it is also possible to appreciate in the previous image. We ensure this class is a singleton by using a private constructor (Line 6) managing a final static single instance of the class (line 7) and allowing its acces only by using the factory, that manages the access to the class, always returning the same instance, representing a singleton management.
 
 ### Decorators
-For the Decorators we implemented the following classes, the SafeGoMap (Map to be decorated), SafeGoMapDecorator abstract class that defines the structure of the decorators, and MapDecorators, package that includes the classes that decorate the Map:\n
+For the Decorators we implemented the following classes, the SafeGoMap (Map to be decorated), SafeGoMapDecorator abstract class that defines the structure of the decorators, and MapDecorators, package that includes the classes that decorate the Map:
+
 <img width="160" alt="image" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/05e86df9-43af-4633-9f1a-a3cc16de9a48">
-As shown in the following image, the SafeGoDecorator class defines the structure of the decorators:\n
+
+As shown in the following image, the SafeGoDecorator class defines the structure of the decorators:
+
 <img width="372" alt="image" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/e2076f7b-6947-464a-8766-4c0df52ed6d3">
-And the MapDecorators decorates the map including layers as following:\n
+
+And the MapDecorators decorates the map including layers as following:
+
 <img width="369" alt="image" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/99026591-6ecb-4d61-82e4-1dff844f6077">
 
 
