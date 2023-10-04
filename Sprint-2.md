@@ -40,9 +40,7 @@ For our Backend, which contains both Business and Analytics, we needed to make a
 
 ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/d74e9e6d-4813-4841-be4e-760f6d06e669)
 
-In regards to our specific analytics pipelines we used the crashlytics from Fireblocks and created our own.
-
-RATIONALE
+In regards to our specific analytics pipelines we used the Firebase for their analytics engine, crashalytics and performance. For that aspect we installed the corresponding libraries and SDK for each one, and included our keys so that both applications combine to a single backend. 
 
 # Architectural Design
 
