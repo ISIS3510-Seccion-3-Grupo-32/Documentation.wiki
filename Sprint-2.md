@@ -2,6 +2,10 @@
 
 We implemented the following business questions that we had established in the previous sprint:
 
+* **Type 2:** In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) is the crime classified?
+
+* **Type 2:** Which streets have the highest rate of crime classified as felonies?
+
 * **Type 5 Question: What is the distance between the user and the closest report made in the last day?**
 
 Implementation:
@@ -95,11 +99,19 @@ Our facade its importing all the subsistems that send the information to the Fir
 
 ## Feature with a Sensor
 
+The geolocation is used for the Map.
+
 ## Feature that Solves Type 2 Questions
+
+Our Type 2 Question, seen above, is "In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) is the crime classified?" which is answered in the following feature.
 
 ## Context Aware Feature
 
+Our geolocation showing a Pin on the map is a context aware feature as well, as it intakes context through the geolocation and has the actuator in the GUI's Map pin.
+
 ## Smart Feature
+
+The Smart Feature implemented improves the user's experience by showing them the nearest crime reported on the same day, which allows them to easily gauge the danger of the zone they are currently in. It does this automatically upon opening and is data driven by dynamically updated based on the most recent reports, and it recalculates the results with a new distance vector showcased to the users.
 
 ## User Authentication Feature
 
@@ -115,8 +127,9 @@ As it has been mentioned previously, we first designed the views in figma, and c
 ![IOS Registration View](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/Registration.jpeg)
 
 
-
 ## Feature with External Service
+
+We retrieve the location of previous reports within the Backend to our Reports Database. This allows us to show the user the nearest crime. By accessing the Backend we are reaching an External Service.
 
 
 # Ethics Component
