@@ -13,18 +13,15 @@ Data is showed in a pop up when the user clicks on the street. An image of that 
 
 
 # Analytics Pipeline
+For our Backend, which contains both Business and Analytics, we needed to make a single one for both apps. Which is why we used the Facade Pattern because as it allows it to be integral and atomic services that work for both apps. It allows us to use all the data in just one place, and aggregating data from both Apps which is needed for our functions. Similarly, the micro systems are operational and useful for both, allowing for less work and more homogeneous in the services provided to the users, regardless of device used. This means our backend's deployment, to follow the pattern, looks like this:
+
 ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/d74e9e6d-4813-4841-be4e-760f6d06e669)
 
-We choose to use a Facade Pattern because we wanted to have a Backend that's integral and have atomic services that work for both apps, using all the data in just one place, trying to focusing all the data for both, because we know that the data we are going to manage it's important, they are reports from the police and it's true that every user should see the same app in real time.
-
-Also we want to make sure that the Microsystems of the App are not operational in just one app, we want both to be totally homogeneus in the amount of data they got and for that reason we want a have them build in the backend, briging information to a Facade that it's going to retrieve all the info the APP needs to work.
-
-PICTURE
+In regards to our specific analytics pipelines we used the crashlytics from Fireblocks and created our own.
 
 ## Rationale
 
 # Architectural Design
-We need at least 6 implemented
 
 ## Architecture Patterns
 
@@ -32,8 +29,9 @@ For iOS and Android we used the Model View Viewmodel (MVVM) architectural patter
 
 ![mvvm_Model](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/mvvm.png)
 
-For iOS we implemented it by creating classes ViewModel and Views separately, where the View instances the ViewModel to utilize the functions and variables it may contain.
+For iOS we implemented it by creating classes ViewModel and Views separately, where the View instances the ViewModel to utilize the functions and variables it may contain. That means that within the project we've created separate folders for each one as seen in the following images. Similarly, the class declarations are congruent to the structure, instancing as necessary their ViewModel counterpart.
  
+![mvvm3](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/ios_mvvm_3.png)
 ![mvvm1](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/ios_mvvm_1.png)
 ![mvvm2](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/ios_mvvm_2.png)
 
