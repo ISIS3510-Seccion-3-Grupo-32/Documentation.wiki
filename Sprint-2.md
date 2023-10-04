@@ -8,7 +8,7 @@ For our Business Questions, according to what we discuss in class, we implemente
 
 * **Type 5:** Question: What is the distance between the user and the closest report made in the last day?
 
-Implementation:
+Implementation can be seen in the following picture. In this a user upon opening the app can visualize this information of nearest report made.
 
 ![Imagen de WhatsApp 2023-10-03 a las 21 12 50_58b279ec](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/ab73974a-7331-459c-9a6d-a9d66e8e9f2f)
 
