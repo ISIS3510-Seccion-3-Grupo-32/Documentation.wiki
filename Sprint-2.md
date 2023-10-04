@@ -47,14 +47,14 @@ For Android we chose MVVM pattern too and as we show in the following model we g
 
 We used the following design pattern:
 
-* Decorators 
+### Decorators 
 
-* Singleton
+### Singleton
 
-* Observer
+### Observer
 
 
-* Facade
+### Facade
 
 In Android we used facade to manage the reports of the events that were hapenning in the city, we did it because we want to notify the reports in an atomic form and we want to avoid collisions between reports, using only one subsistem to add the info to the database, we did it like that because the reports that we are developing are prescripted and have clear and premade subjects, so we dont have to process any words or inputs from the user.
 
