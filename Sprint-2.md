@@ -10,7 +10,7 @@
 
 * **Type 2 Question: In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) is the crime classified?**
 
-***Type 2 Question: Which streets have the highest rate of crime classified as felonies?**
+* **Type 2 Question: Which streets have the highest rate of crime classified as felonies?**
 
 * **Type 3 Question: What is the distance between the user and the closest report made in the last day?**
 
