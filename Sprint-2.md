@@ -88,6 +88,8 @@ And the MapDecorators decorates the map including layers as following:
 
 ![ios_observer](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/ios_observable.png)
 
+The Observer Pattern, as we saw in class, is behavioral and has a subject/provider and an observer. In SwiftUI by using ObservableObjects we are implementing it as this type of class alongside the internal implementation of SwiftUI works on this pattern. In our case, our ViewModels are all ObservableObjects that we use. We chose this Pattern as it allows the state changes required for MVVM and the separation of these also needs, and is easily implemented within SwiftUI as it is the recommended way of working with MVVM. Thus we can distribute notifications between our View and ViewModel.
+
 ### Facade
 
 In Android we used facade to manage the reports of the events that were hapenning in the city, we did it because we want to notify the reports in an atomic form and we want to avoid collisions between reports, using only one subsistem to add the info to the database, we did it like that because the reports that we are developing are prescripted and have clear and premade subjects, so we dont have to process any words or inputs from the user.
