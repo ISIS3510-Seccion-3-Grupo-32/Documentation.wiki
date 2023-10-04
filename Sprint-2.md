@@ -122,6 +122,8 @@ Our geolocation showing a Pin on the map is a context aware feature as well, as 
 
 The Smart Feature implemented improves the user's experience by showing them the nearest crime reported on the same day, which allows them to easily gauge the danger of the zone they are currently in. It does this automatically upon opening and is data driven by dynamically updated based on the most recent reports, and it recalculates the results with a new distance vector showcased to the users.
 
+![Imagen de WhatsApp 2023-10-03 a las 21 12 50_58b279ec](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/ab73974a-7331-459c-9a6d-a9d66e8e9f2f)
+
 ## User Authentication Feature
 
 We implemented both authentication and registration. 
