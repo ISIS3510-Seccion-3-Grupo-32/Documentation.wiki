@@ -103,6 +103,8 @@ authentication should be connected to the backend).
 We implemented both authentication and registration. 
 In both Android and IOS we have a view where the user is able to authenticate themselves before using the other functionalities of the app. Below, both the views can be seen. 
 
+![IOS Authentication view](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/Authentication.jpeg)
+
 # Ethics Component
 
 [Link to Video](https://youtu.be/wmER_yIAbvY)
