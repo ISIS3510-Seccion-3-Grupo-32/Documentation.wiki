@@ -100,7 +100,8 @@ Our facade its importing all the subsistems that send the information to the Fir
 * functionality that uses external services. (One functionality different form
 authentication should be connected to the backend).
 
-We implemented both authentication and registration
+We implemented both authentication and registration. 
+In both Android and IOS we have a view where the user is able to authenticate themselves before using the other functionalities of the app. Below, both the views can be seen. 
 
 # Ethics Component
 
