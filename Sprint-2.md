@@ -6,6 +6,10 @@ For our Business Questions, according to what we discuss in class, we implemente
 
 * **Type 2:** Which streets have the highest rate of crime classified as felonies?
 
+**Type 3:** Are users requesting any specific features that we haven't implemented?
+
+For this we have included a PQRS form, within the App there is link to this form. Therein through the Suggesitons users can request specific features that they might need. This way we can compile their requests and recognize if they are requesting features, and if so, which ones.
+
 * **Type 5:** Question: What is the distance between the user and the closest report made in the last day?
 
 Implementation can be seen in the following picture. In this a user upon opening the app can visualize this information of nearest report made.
