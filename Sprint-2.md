@@ -110,7 +110,7 @@ In both Android and IOS we have a view where the user is able to authenticate th
 
 ![IOS Authentication view](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/Authentication.jpeg)
 
-As it has been mentioned previously, we first designed the views in figma, and chose the color palette, therefore, both views are fairly similar, nonetheless, minor differences can be seen, since one was done on flutter and the other on swift.  
+As it has been mentioned previously, we first designed the views in figma, and chose the color palette, therefore, both views are fairly similar, nonetheless, minor differences can be seen, since one was done on flutter and the other on swift. Snippet of the same part of both codes are shown below. 
 
 ![IOS Registration VIew](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/Registration.jpeg)
 
