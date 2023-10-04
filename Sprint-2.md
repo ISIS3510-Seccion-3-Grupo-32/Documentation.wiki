@@ -142,6 +142,8 @@ As it has been mentioned previously, we first designed the views in figma, and c
 
 We retrieve the location of previous reports within the Backend to our Reports Database. This allows us to show the user the nearest crime. By accessing the Backend we are reaching an External Service.
 
+![Imagen de WhatsApp 2023-10-03 a las 21 12 50_58b279ec](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/ab73974a-7331-459c-9a6d-a9d66e8e9f2f)
+
 
 # Ethics Component
 
