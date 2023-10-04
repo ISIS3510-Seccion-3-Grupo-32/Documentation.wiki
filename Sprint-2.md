@@ -86,6 +86,7 @@ And the MapDecorators decorates the map including layers as following:
 
 ### Observer
 
+![ios_observer](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/ios_observable.png)
 
 ### Facade
 
