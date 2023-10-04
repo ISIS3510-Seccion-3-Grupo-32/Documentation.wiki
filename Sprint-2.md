@@ -127,7 +127,7 @@ This is a factory patter because the ButtonFactory struct encapsulates the creat
 
 ## Feature with a Sensor
 
-The geolocation is used for the Map.
+Geolocation is an important sensor, especially in our application related to maps and navigation. Our app uses the device's own geolocation sensor to accurately determine a user's location on Earth. Furthermore, in our specific context, we use geolocation to establish the starting point from which the user will begin their route in a safer manner. This feature is fundamental in ensuring an optimal and secure navigation experience in our applications. In the future we wish to use this even more and be able to share this with friends within the app or even outside of it, as an added safety feature.
 
 ## Feature that Solves Type 2 Questions
 
