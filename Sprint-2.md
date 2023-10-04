@@ -33,18 +33,16 @@ For iOS and Android we used the Model View Viewmodel (MVVM) architectural patter
 
 ![mvvm_Model](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/mvvm.png)
 
-iOS Class Diagram:
-![mvvmios](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/MVVM_ios.drawio.png)
-
 For iOS we implemented it by creating classes ViewModel and Views separately, where the View instances the ViewModel to utilize the functions and variables it may contain. That means that within the project we've created separate folders for each one as seen in the following images. Similarly, the class declarations are congruent to the structure, instancing as necessary their ViewModel counterpart.
  
 ![mvvm3](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/ios_mvvm_3.png)
 ![mvvm1](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/ios_mvvm_1.png)
 ![mvvm2](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/ios_mvvm_2.png)
 
+![mvvmios](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/MVVM_ios.drawio.png)
+
 Android Class Diagram:
 In this Diagram, we can appreciate the design patterns implemented, to be explained below:
-
 ![Modelo Componentes - Design Patterns Android (2)](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/5710c9bc-5781-4f5c-a655-ce0d88dc0c06)
 
 In terms of the Architectural patterns, for Android we chose MVVM pattern too.\n
@@ -105,9 +103,13 @@ Our facade its importing all the subsistems that send the information to the Fir
 authentication should be connected to the backend).
 
 We implemented both authentication and registration. 
-In both Android and IOS we have a view where the user is able to authenticate themselves before using the other functionalities of the app. Below, both the views can be seen. 
+In both Android and IOS we have a view where the user is able to authenticate themselves before using the other functionalities of the app. Below, both the IOS and the Android view can be seen respectively. 
 
 ![IOS Authentication view](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/Authentication.jpeg)
+
+As it has been mentioned previously, we first designed the views in figma, and chose the color palette, therefore, 
+
+![IOS Registration VIew](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/Registration.jpeg)
 
 # Ethics Component
 
