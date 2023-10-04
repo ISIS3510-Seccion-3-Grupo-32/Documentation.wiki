@@ -1,5 +1,7 @@
 # Implemented Business Questions
 
+We implemented the following business questions that we had established in the previous sprint. The following list shows 3 type 1 questions, 3 type 2 and 1 type 3. 
+
 * **Type 1 Question: What is the most common cause of app crashes at peak hours in a week?**
 
 * **Type 1 Question: What the average time of loading of the app during peak hours in a day?**
