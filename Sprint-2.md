@@ -20,14 +20,14 @@ Implementation can be seen in the following picture. In this a user upon opening
 
 Secondly are the Business Questions implemented with the help of Firebase:
 
-**Type 1:** What is the average app usage time per day?
+* **Type 1:** What is the average app usage time per day?
 
 Utilizing Firebase they can show a graph for average time of interaction in the last 7 days. We specifically had to configure it to show the last week, and it could be changed to showcase specific weeks or longer periods. However, for our Business Question we only show the last 7 days, a seen in the figure below:
 
 ![bqt2](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/BQ_T2_avg_time.png)
 
 
-**Type 3:** Which is the least used core functionality? How many times is it being used?
+* **Type 3:** Which is the least used core functionality? How many times is it being used?
 
 For this we also employed the Firebase analytics, where we can visualize the number of events for each event type, this allows us to recognize what is being used least and how much it is. This also means that as new core features are developed and added we can include them to our analytics.
 
