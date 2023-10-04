@@ -1,5 +1,11 @@
 # Implemented Business Questions
 
+* **Type 1 Question: What is the most common cause of app crashes at peak hours in a week?**
+
+* **Type 1 Question: What the average time of loading of the app during peak hours in a day?**
+
+* **Type 1 Question: What is the average app usage time per day?**
+
 * **Type 2 Question: How many days, on average, pass between user-reported safety concerns on specific routes?**
 
 Data is showed in a pop up when the user clicks on the street. An image of that is shown below: 
