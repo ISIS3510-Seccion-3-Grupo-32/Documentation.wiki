@@ -14,6 +14,12 @@ Implementation:
 
 Secondly are the Business Questions implemented with the help of Firebase:
 
+**Type 1:** What is the average app usage time per day?
+
+Utilizing Firebase they can show a graph for average time of interaction in the last 7 days. We specifically had to configure it to show the last week, and it could be changed to showcase specific weeks or longer periods. However, for our Business Question we only show the last 7 days, a seen in the figure below:
+
+![bqt2](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/BQ_T2_avg_time.png)
+
 
 # Analytics Pipeline
 For our Backend, which contains both Business and Analytics, we needed to make a single one for both apps. Which is why we used the Facade Pattern because as it allows it to be integral and atomic services that work for both apps. It allows us to use all the data in just one place, and aggregating data from both Apps which is needed for our functions. Similarly, the micro systems are operational and useful for both, allowing for less work and more homogeneous in the services provided to the users, regardless of device used. This means our backend's deployment, to follow the pattern, looks like this:
