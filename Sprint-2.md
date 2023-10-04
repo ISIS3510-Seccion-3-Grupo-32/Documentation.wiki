@@ -96,8 +96,9 @@ In Android we used facade to manage the reports of the events that were hapennin
 
 ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/a6db948c-e66d-463c-b0c8-70f0e2657e41)
 
-Our facade its importing all the subsistems that send the information to the Firebase, the subsystem its only accesible from the facade and it's used when the user sends a premade report.
+Our facade its importing all the subsistems that send the information to the Firebase, the subsystem its only accesible from the facade and it's used when the user sends a premade report, but it respects the MMVM model so they have and intermediate subsistem that's called ReportsViewModel
 ![Imagen de WhatsApp 2023-10-03 a las 17 23 56_91fd5b67](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/9a977702-d938-4d8a-b21d-3fef58176477)
+![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/202e1a32-2ebb-4b38-9ec2-28e0a9117730)
 
 ![Imagen de WhatsApp 2023-10-03 a las 17 24 43_6a55f156](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/6aad9a83-f715-4c84-af33-e645ab5b262d)
 
