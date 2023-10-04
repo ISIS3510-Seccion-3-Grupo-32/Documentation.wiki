@@ -41,11 +41,11 @@ Android Class Diagram:
 In this Diagram, we can appreciate the design patterns implemented, to be explained below:
 ![Modelo Componentes - Design Patterns Android (2)](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/5710c9bc-5781-4f5c-a655-ce0d88dc0c06)
 
-In terms of the Architectural patterns, for Android we chose MVVM pattern too.
+In terms of the Architectural patterns, for Android we chose MVVM pattern too.\n
 <img width="476" alt="image" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/f599ee99-cc61-4bb5-9b7c-559a59151f76">
-Here we can see the implementation of the comunication inside of a View, where it uses the Provider to ensure that the communication follows de MVVM design pattern, binding the ViewModel, but without making a direct request.
+Here we can see the implementation of the communication inside a View, where it uses the Provider to ensure that the communication follows de MVVM design pattern, binding the ViewModel, but without making a direct request.\n
 <img width="519" alt="image" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/c02e3073-03e9-484f-b883-7c1bef34c76f">
-In this image it is possible to apreciate the definition of a ViewModel, extending ChangeNotifier that allows to ViewModel to notify the Views of the changes, without having a direct comunication, using the NotifyListener dart function. (Line 36)
+In this image it is possible to appreciate the definition of a ViewModel, extending ChangeNotifier that allows to ViewModel to notify the Views of the changes, without having a direct communication, using the NotifyListener dart function. (Line 36)
 
 
 
@@ -55,11 +55,11 @@ We used the following design pattern:
 In Android we defined a singleton class for managing authentication, as it is also possible to appreciate in the previous image. We ensure this class is a singleton by using a private constructor (Line 6) managing a final static single instance of the class (line 7) and allowing its acces only by using the factory, that manages the access to the class, always returning the same instance, representing a singleton management.
 
 ### Decorators
-For the Decorators we implemented the following classes, the SafeGoMap (Map to be decorated), SafeGoMapDecorator abstract class that defines the structure of the decorators, and MapDecorators, package that includes the classes that decorate the Map:
+For the Decorators we implemented the following classes, the SafeGoMap (Map to be decorated), SafeGoMapDecorator abstract class that defines the structure of the decorators, and MapDecorators, package that includes the classes that decorate the Map:\n
 <img width="160" alt="image" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/05e86df9-43af-4633-9f1a-a3cc16de9a48">
-As shown in the following image the SafeGoDecorator class defines the structure of the decorators:
+As shown in the following image, the SafeGoDecorator class defines the structure of the decorators:\n
 <img width="372" alt="image" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/e2076f7b-6947-464a-8766-4c0df52ed6d3">
-And the MapDecorators decorates the map including layers as following:
+And the MapDecorators decorates the map including layers as following:\n
 <img width="369" alt="image" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/99026591-6ecb-4d61-82e4-1dff844f6077">
 
 
