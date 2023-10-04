@@ -33,15 +33,19 @@ For iOS and Android we used the Model View Viewmodel (MVVM) architectural patter
 
 ![mvvm_Model](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/mvvm.png)
 
+iOS Class Diagram:
+![mvvmios](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/MVVM_ios.drawio.png)
+
 For iOS we implemented it by creating classes ViewModel and Views separately, where the View instances the ViewModel to utilize the functions and variables it may contain. That means that within the project we've created separate folders for each one as seen in the following images. Similarly, the class declarations are congruent to the structure, instancing as necessary their ViewModel counterpart.
  
 ![mvvm3](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/ios_mvvm_3.png)
 ![mvvm1](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/ios_mvvm_1.png)
 ![mvvm2](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/ios_mvvm_2.png)
 
-![mvvmios](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/MVVM_ios.drawio.png)
+
 
 Android Class Diagram:
+
 In this Diagram, we can appreciate the design patterns implemented, which is MVVM as well:
 
 ![Modelo Componentes - Design Patterns Android (2)](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/5710c9bc-5781-4f5c-a655-ce0d88dc0c06)
