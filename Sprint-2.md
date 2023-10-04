@@ -6,7 +6,7 @@ We implemented the following business questions that we had established in the p
 
 * **Type 2:** Which streets have the highest rate of crime classified as felonies?
 
-* **Type 5 Question: What is the distance between the user and the closest report made in the last day?**
+* **Type 5:** Question: What is the distance between the user and the closest report made in the last day?
 
 Implementation:
 
