@@ -126,7 +126,10 @@ The geolocation is used for the Map.
 ## Feature that Solves Type 2 Questions
 
 Our Type 2 Question, seen above, is "In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) is the crime classified?" which is answered in the following feature. also we get this reports by using the users reports in app, and saving that information inside our backend. 
+
 ![Imagen de WhatsApp 2023-10-02 a las 18 04 59_259b87c4](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/c1fa7acd-ef1c-4fdb-9f5d-6d377c1eb5c0)
+
+
 ![Imagen de WhatsApp 2023-10-03 a las 21 51 40_941d5535](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/fc3b2682-9906-4998-8a80-fb6bd69b265e)
 
 
