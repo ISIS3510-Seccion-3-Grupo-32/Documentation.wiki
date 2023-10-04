@@ -1,18 +1,6 @@
 # Implemented Business Questions
 
-We implemented the following business questions that we had established in the previous sprint. The following list shows 3 type 1 questions, 3 type 2 and 1 type 3. 
-
-* **Type 1 Question: What is the most common cause of app crashes at peak hours in a week?**
-
-* **Type 1 Question: What the average time of loading of the app during peak hours in a day?**
-
-* **Type 1 Question: What is the average app usage time per day?**
-
-* **Type 2 Question: How many days, on average, pass between user-reported safety concerns on specific routes?**
-
-* **Type 2 Question: In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) is the crime classified?**
-
-* **Type 2 Question: Which streets have the highest rate of crime classified as felonies?**
+We implemented the following business questions that we had established in the previous sprint:
 
 * **Type 2,3 Question: What is the distance between the user and the closest report made in the last day?**
 
