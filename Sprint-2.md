@@ -8,7 +8,9 @@ For our Business Questions, according to what we discuss in class, we implemente
 
 **Type 3:** Are users requesting any specific features that we haven't implemented?
 
-For this we have included a PQRS form, within the App there is link to this form. Therein through the Suggestions users can request specific features that they might need. This way we can compile their requests and recognize if they are requesting features, and if so, which ones.
+For this we have included a PQRS form, within the App there is link to this form. Therein through the Suggestions users can request specific features that they might need. This way we can compile their requests and recognize if they are requesting features, and if so, which ones. The following is an example of what the forms looks like with one sample answer from the developers side.
+
+![example](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/PQRS%20forms.png)
 
 * **Type 5:** Question: What is the distance between the user and the closest report made in the last day?
 
@@ -23,6 +25,13 @@ Secondly are the Business Questions implemented with the help of Firebase:
 Utilizing Firebase they can show a graph for average time of interaction in the last 7 days. We specifically had to configure it to show the last week, and it could be changed to showcase specific weeks or longer periods. However, for our Business Question we only show the last 7 days, a seen in the figure below:
 
 ![bqt2](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/BQ_T2_avg_time.png)
+
+
+**Type 3:** Which is the least used core functionality? How many times is it being used?
+
+For this we also employed the Firebase analytics, where we can visualize the number of events for each event type, this allows us to recognize what is being used least and how much it is. This also means that as new core features are developed and added we can include them to our analytics.
+
+![bq3mostused](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/BQ3_most_used.png)
 
 
 # Analytics Pipeline
