@@ -121,6 +121,8 @@ Our facade its importing all the subsistems that send the information to the Fir
 
 This is a factory patter because the ButtonFactory struct encapsulates the creation of SGButtonLR instances by offering a static method, createButton(title:action:). This method abstracts the details of how the SGButtonLR is created, allowing the consumer to request a new button instance by providing a title and an action closure. This separation of concerns and centralization of creation logic align with the factory pattern's principles, promoting code organization, reusability, and maintainability.
 
+![factory](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/factoryios.jpeg)
+
 # List of Implemented Features
 
 ## Feature with a Sensor
