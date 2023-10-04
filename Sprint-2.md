@@ -141,7 +141,7 @@ Our Type 2 Question, seen above, is "In which of the four categories (felonies, 
 
 ## Context Aware Feature
 
-Our geolocation showing a Pin on the map is a context aware feature as well, as it intakes context through the geolocation and has the actuator in the GUI's Map pin.
+Our geolocation feature, which enables applications and services to deliver location-specific information and content to users, displays a pin on the map. This pin serves as an actuator in the graphical user interface (GUI)
 
 ## Smart Feature
 
