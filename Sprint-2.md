@@ -25,7 +25,6 @@ In regards to our specific analytics pipelines we used the crashlytics from Fire
 
 RATIONALE
 
-
 # Architectural Design
 
 ## Architecture Patterns
@@ -58,6 +57,7 @@ In this image it is possible to appreciate the definition of a ViewModel, extend
 
 ## Design Patterns
 We used the following design pattern:
+
 ### Singleton
 In Android we defined a singleton class for managing authentication, as it is also possible to appreciate in the previous image. We ensure this class is a singleton by using a private constructor (Line 6) managing a final static single instance of the class (line 7) and allowing its acces only by using the factory, that manages the access to the class, always returning the same instance, representing a singleton management.
 
