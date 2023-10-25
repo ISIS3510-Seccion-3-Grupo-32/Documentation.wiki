@@ -14,9 +14,7 @@ Sprint 2
 * [Sprint 2](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/wiki/Sprint-2)
 
 Sprint 3
-* Micro Sprint 10?
-* Micro Sprint 11?
-* Sprint 3
+* [Sprint 3](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/wiki/Sprint-3)
 
 
 Este es el grupo 32 que esta compuesto por 6 integrantes:
