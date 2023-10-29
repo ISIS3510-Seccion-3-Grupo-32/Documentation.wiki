@@ -4,7 +4,36 @@ Design solutions with eventual connectivity strategies and argue your choices. Y
 
 # Implemented Business Questions for Sprint 3
 
+## Old Business Questions
+
+* **Type 2:** In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) is the crime classified?
+
+* **Type 3:** Are users requesting any specific features that we haven't implemented?
+
+* **Type 5:** Question: What is the distance between the user and the closest report made in the last day?
+
+* **Type 1:** What is the average app usage time per day?
+
+* **Type 3:** Which core functionality is being used in average less than 10 times in a week by the users?
+
+* **Type 3:** Which is the least used core functionality? How many times is it being used in a week?
+
+## New Business Questions
+
 Implement 6 business questions (BQ). These questions are different from the BQs from Sprint 2. (This is evaluated during the Viva voce)
+
+* **Type 1:** What is the frequency of user-reported bugs in a day?
+
+* **Type 2:** Which streets have the highest rate of crime classified?
+
+* **Type 2:** Which streets have the highest rate of crime classified as felonies?
+
+* **Type 4:** What are the peak hours when users of the app say they are going to get an uber or a cab?
+
+* **Type 4:** After what distance, do most users of the app prefer to use public transportation instead of walking?
+
+* **Type 5:** In which neighborhoods is most of the crime happening?
+
 
 # List of Implemented Functionality
 
