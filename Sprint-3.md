@@ -44,11 +44,19 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 
 * For each Functionality
 
+On Demand checking for internet connection
+
 # Implemented Local Storage Strategies
+
+After doing a trip it will be stored in local storage
 
 # Implemented Multi-Threading Strategies
 
+A thread for constantly updating map location
+
 # Implemented Caching Strategy
+
+When a route is selected it will be "Online then Cache" to be stored if internet fails
 
 # Ethics Component
 
