@@ -6,17 +6,17 @@ Design solutions with eventual connectivity strategies and argue your choices. Y
 
 ## Old Business Questions
 
-* **Type 2:** In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) is the crime classified?
-
-* **Type 3:** Are users requesting any specific features that we haven't implemented?
-
-* **Type 5:** Question: What is the distance between the user and the closest report made in the last day?
-
 * **Type 1:** What is the average app usage time per day?
+
+* **Type 2:** In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) is the crime classified?
 
 * **Type 3:** Which core functionality is being used in average less than 10 times in a week by the users?
 
 * **Type 3:** Which is the least used core functionality? How many times is it being used in a week?
+
+* **Type 3:** Are users requesting any specific features that we haven't implemented?
+
+* **Type 5:** Question: What is the distance between the user and the closest report made in the last day?
 
 ## New Business Questions
 
