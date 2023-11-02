@@ -60,7 +60,7 @@ When a route is selected it will be "Online then Cache" to be stored if internet
 
 # Ethics Component
 
-Link to video
+[Link to Video](https://youtu.be/_SwT-XWRS-g)
 
 # Final Remarks
 
