@@ -24,7 +24,7 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 
 * **Type 1:** What is the frequency of user-reported bugs in a day?
 
-* **Type 2:** Which streets have the highest rate of crime classified?
+* **Type 2:** Which Neighbor have the highest rate of crime classified?
 
 * **Type 2:** Which streets have the highest rate of crime classified as felonies?
 
