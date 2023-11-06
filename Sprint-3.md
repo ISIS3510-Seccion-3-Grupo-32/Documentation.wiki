@@ -59,6 +59,10 @@ This is the main file where the network method is located. Then each controller 
 
 # Implemented Local Storage Strategies
 
+## IOS
+
+In IOS, we dealt with small things that did not take up a lot of storage in local storage. There are 2 categories that we saved in the local storage; system settings and saved addresses (that are a maximum of four. )
+
 After doing a trip it will be stored in local storage
 ## Android
 In Android we used preferences to store elements like the Crime Report that the user is writing before he sends it, so if the user tabs to other app or closes it his information wont be lost unless he sends the report. 
