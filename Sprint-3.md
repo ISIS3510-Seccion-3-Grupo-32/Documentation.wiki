@@ -2,6 +2,8 @@
 
 Design solutions with eventual connectivity strategies and argue your choices. You must describe which eventual connectivity scenarios are you going to manage. Moreover, you should describe your eventual connectivity scenarios and show how the app behaves on them
 
+Our Connectivity Solutions are based on constantly communicating to the user about their connection. That way, the anti-patterns are avoided, as the user knows, for example, why the map is blurry.
+
 # Implemented Business Questions for Sprint 3
 
 ## Old Business Questions
