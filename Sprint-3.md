@@ -74,9 +74,11 @@ A thread for constantly updating map location
 
 ## IOS
 
-Multi-threading in IOS uses the Grand Central Dispatch, which is an amazing way 
+Multi-threading in IOS uses the Grand Central Dispatch, which is a centralized and user friendly way to handle concurrency and multi-threading. We use it often in IOS, the following code is just one example.
 
 ![async](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint3/multithreading_async.png)
+
+As a whole the strategy is to reduce overhead, which means minimizing usage without harming performance or leading to bugs. The code uses main.asyncAfter which is executed in the main thread and after 7 seconds goes to the log in view or the home view as necessary. It is done in the main thread because it changes the UI which can only be handled by the main thread of the app.
 
 # Implemented Caching Strategy
 
