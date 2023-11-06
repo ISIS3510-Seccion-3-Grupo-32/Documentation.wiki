@@ -45,7 +45,9 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 **IOS**
 
 In IOS we created a file named Repository. In this file we handle the connectivity using Network, an IOS library which we imported. The code can be seen in the following image: 
-![Code for Network Connection](Pictures/Screenshot 2023-11-05 at 9.17.51 PM.png)
+![Code for Network Connection](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/26c0b864799e5c709a58c10432636c2d86c970af/Pictures/Screenshot%202023-11-05%20at%209.17.51%20PM.png)
+
+This is the main file where the network method is located. Then each controller calls this file to check the network connection of each view. 
 
 **Android**
 
