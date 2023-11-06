@@ -26,15 +26,16 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 
 * **Type 1:** What is the frequency of user-reported bugs in a day?
 
-* **Type 2:** Which neighborhoods have the highest rate of crime classified?
-
-* **Type 2:** Which neighborhoods have the highest rate of felonies?
-
 * **Type 4:** What are the peak hours when users of the app say they are going to get an uber or a cab?
 
 * **Type 4:** After what distance, do most users of the app prefer to use public transportation instead of walking?
 
+* **Type 4:** What are the biggest trends in tourism movement that can be seen through the app?
+
 * **Type 5:** In which neighborhoods is most of the crime happening?
+
+* **Type 5:** Is there a correlation between the age of a user's device and app performance (e.g., crashes or slow loading times)?
+
 
 
 # List of Implemented Functionality
