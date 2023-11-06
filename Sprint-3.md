@@ -42,7 +42,7 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 
 # Implemented Eventual Connectivity Strategies
 
-**IOS**
+## IOS
 
 In IOS we created a file named Repository. In this file we handle the connectivity using Network, an IOS library which we imported. The code can be seen in the following image: 
 ![Code for Network Connection](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/26c0b864799e5c709a58c10432636c2d86c970af/Pictures/Screenshot%202023-11-05%20at%209.17.51%20PM.png)
@@ -62,6 +62,12 @@ After doing a trip it will be stored in local storage
 # Implemented Multi-Threading Strategies
 
 A thread for constantly updating map location
+
+## IOS
+
+Multi-threading in IOS uses the Grand Central Dispatch, which is an amazing way 
+
+![async](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint3/multithreading_async.png)
 
 # Implemented Caching Strategy
 
