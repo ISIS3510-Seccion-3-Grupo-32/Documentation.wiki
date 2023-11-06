@@ -42,9 +42,12 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 
 # Implemented Eventual Connectivity Strategies
 
-* For each Functionality
+**IOS**
 
-On Demand checking for internet connection
+In IOS we created a file named Repository. In this file we handle the connectivity using Network, an IOS library which we imported. The code can be seen in the following image: 
+
+**Android**
+
 
 # Implemented Local Storage Strategies
 
