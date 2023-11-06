@@ -58,8 +58,17 @@ This is the main file where the network method is located. Then each controller 
 # Implemented Local Storage Strategies
 
 After doing a trip it will be stored in local storage
+## Android
+In Android we used preferences to store elements like the Crime Report that the user is writing before he sends it, so if the user tabs to other app or closes it his information wont be lost unless he sends the report. 
+
+[Video :)](https://youtu.be/RKOLuxhWPsw)
+
+![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/dfea036a-fd27-4281-be4a-87b225cf74c0)
+
 
 # Implemented Multi-Threading Strategies
+## Android
+
 
 A thread for constantly updating map location
 
