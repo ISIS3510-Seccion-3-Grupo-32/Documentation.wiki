@@ -54,7 +54,7 @@ This is the main file where the network method is located. Then each controller 
 2. A video of what happens when the connectivity works fine. 
 3. A video of what happens when there is no connectivity. 
 
-**Android**
+## Android
 
 
 # Implemented Local Storage Strategies
@@ -63,7 +63,7 @@ After doing a trip it will be stored in local storage
 ## Android
 In Android we used preferences to store elements like the Crime Report that the user is writing before he sends it, so if the user tabs to other app or closes it his information wont be lost unless he sends the report. 
 
-[Video :)](https://youtu.be/RKOLuxhWPsw)
+[Video](https://youtu.be/RKOLuxhWPsw)
 
 ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/dfea036a-fd27-4281-be4a-87b225cf74c0)
 
@@ -84,7 +84,13 @@ As a whole the strategy is to reduce overhead, which means minimizing usage with
 
 # Implemented Caching Strategy
 
-When a route is selected it will be "Online then Cache" to be stored if internet fails
+## IOS
+
+In IOS for our users' profile picture the image is cached with the strategy cached on network response. This means that the network is asked to retrieve the image and then it is duplicated in cache.
+
+
+
+## Android
 
 # Ethics Component
 
