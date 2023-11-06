@@ -74,6 +74,11 @@ In Android we used preferences to store elements like the Crime Report that the 
 
 A thread for constantly updating map location
 
+In Android we use Futures to manage the requests we make to get information from different places of the Pipeline, as is show there the future promises that he'll get a response from the URL Request that's being made to the Cloud Platform, once the yget the response they decode it and get the neighborhood with the most felonies.
+
+![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/dfb6160b-9a7d-4ddd-a7f0-85d2afad945a)
+
+
 ## IOS
 
 Multi-threading in IOS uses the Grand Central Dispatch, which is a centralized and user friendly way to handle concurrency and multi-threading. We use it often in IOS, the following code is just one example.
