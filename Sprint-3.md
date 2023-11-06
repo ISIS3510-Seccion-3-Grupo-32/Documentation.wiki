@@ -45,6 +45,7 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 **IOS**
 
 In IOS we created a file named Repository. In this file we handle the connectivity using Network, an IOS library which we imported. The code can be seen in the following image: 
+![Code for Network Connection](Pictures/Screenshot 2023-11-05 at 9.17.51 PM.png)
 
 **Android**
 
