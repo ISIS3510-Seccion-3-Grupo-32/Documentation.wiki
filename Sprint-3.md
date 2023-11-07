@@ -181,6 +181,8 @@ As a whole the strategy is to reduce overhead, which means minimizing usage with
 
 In IOS for our users' profile picture the image is cached with the strategy cached on network response. This means that the network is asked to retrieve the image and then it is duplicated in cache.
 
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Image.png)
+
 
 ## Android
 
