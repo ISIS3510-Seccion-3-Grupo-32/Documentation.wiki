@@ -90,6 +90,8 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 * Reload last page when Internet connection was lost
 * View closest incident
 * View most dangerous neighborhood
+* Register birth date using a calendar picker
+* Hide or show password input
 
 # Eventual Connectivity Solutions
 
