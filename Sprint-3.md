@@ -6,8 +6,13 @@ Our Connectivity Solutions are based on constantly communicating to the user abo
 
 ## Android 
 
-In Flutter, every time that the user tries to go to another view or use a function that needs Internet (such as submitting data) we first check the state of the user connection. If the user has an active connection, we allow the change of view or the activity to proceed. Otherwise, we relocate the user to the "NoConnectiviyView", that you can see below. 
+In Flutter/Dart, every time that the user tries to go to another view or use a function that needs Internet (such as submitting data) we first check the state of the user connection. If the user has an active connection, we allow the change of view or the activity to proceed. Otherwise, we relocate the user to the "NoConnectiviyView", that you can see below. 
 
+![NoConnectivityView](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/101802877/671c18e3-76a8-4200-a056-7efba336a969)
+
+
+On this view, the user is noticed that he is not connected to Internet. It is heavily suggested that he clicks on the "Retry" button once his connection is back. If he clicks on "Retry" but he still isn't connected, a pop-up will appear explaining more in details that he has to connect to Internet first and he will stay stuck on the same view. 
+However, if he clicks on "Retry" and his connection is back, he will be relocated to the view of what he was doing previously, with the information (input he had already typed in) saved, in most cases.
 
 
 # Implemented Business Questions for Sprint 3
@@ -43,8 +48,6 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 * **Type 4:** What are the biggest trends in tourism movement that can be seen through the app?
 
 * **Type 5:** In which neighborhoods is most of the crime happening?
-
-![In which neighborhoods is most of the crime happening?](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/In%20which%20neighborhoods%20is%20most%20of%20the%20crime%20happening%3F.png)
 
 * **Type 5:** Is there a correlation between the age of a user's device and app performance (e.g., crashes or slow loading times)?
 
