@@ -46,6 +46,11 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 
 ![What is the most used functionality of the app this past week?](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/What%20is%20the%20most%20used%20functionality%20of%20the%20app%20this%20past%20week%3F.png)
 
+
+* **Type 3:**  How many people are using our app in each city per day, per week and per month?
+
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/How%20many%20people%20are%20using%20our%20app%20in%20each%20city%20per%20day%2C%20per%20week%20and%20per%20month%3F.png)
+
 * **Type 4:** What are the peak hours when users of the app say they are going to get an uber or a cab?
 
 * **Type 4:** After what distance, do most users of the app prefer to use public transportation instead of walking?
