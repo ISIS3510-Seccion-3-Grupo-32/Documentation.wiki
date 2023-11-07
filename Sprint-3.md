@@ -4,6 +4,12 @@ Design solutions with eventual connectivity strategies and argue your choices. Y
 
 Our Connectivity Solutions are based on constantly communicating to the user about their connection. That way, the anti-patterns are avoided, as the user knows, for example, why the map is blurry.
 
+## Android 
+
+In Flutter, every time that the user tries to go to another view or use a function that needs Internet (such as submitting data) we first check the state of the user connection. If the user has an active connection, we allow the change of view or the activity to proceed. Otherwise, we relocate the user to the "NoConnectiviyView", that you can see below. 
+
+
+
 # Implemented Business Questions for Sprint 3
 
 ## Old Business Questions
