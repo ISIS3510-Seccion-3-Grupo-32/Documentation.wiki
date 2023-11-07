@@ -43,7 +43,9 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 
 ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/How%20many%20people%20are%20using%20our%20app%20in%20each%20city%20per%20day%2C%20per%20week%20and%20per%20month%3F.png)
 
-* **Type 4:** What are the peak hours when users of the app say they are going to get an uber or a cab?
+* **Type 4:** How many crimes have been committed in each address?
+
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/How%20many%20crimes%20have%20been%20committed%20in%20each%20address%3F.png)
 
 * **Type 4:** After what distance, do most users of the app prefer to use public transportation instead of walking?
 
