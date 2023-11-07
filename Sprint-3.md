@@ -131,8 +131,9 @@ This is the main file where the network method is located. Then each controller 
 
 ## IOS
 
-In IOS, we dealt with small things that did not take up a lot of storage in local storage. There are 2 categories that we saved in the local storage; system settings and saved addresses (that are a maximum of four. )
+In IOS, we dealt with small things that did not take up a lot of storage in local storage. There are 2 categories that we saved in the local storage; system settings and saved addresses (that are a maximum of four.) Below part of the code of how the local storage is handled can be seen below in the second category that was mentioned. 
 
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/ChangeAddressViewController.png)
 
 
 ## Android
