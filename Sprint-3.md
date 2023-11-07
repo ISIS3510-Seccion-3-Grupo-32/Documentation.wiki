@@ -60,8 +60,6 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 
 ![Crime Happening](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/In%20which%20neighborhoods%20is%20most%20of%20the%20crime%20happening%3F.png)
 
-* **Type 5:** Is there a correlation between the age of a user's device and app performance (e.g., crashes or slow loading times)?
-
 
 
 # List of Implemented Functionality
