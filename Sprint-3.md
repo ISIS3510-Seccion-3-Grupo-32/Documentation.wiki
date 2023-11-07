@@ -124,8 +124,16 @@ In IOS we created a file named Repository. In this file we handle the connectivi
 
 This is the main file where the network method is located. Then each controller calls this file to check the network connection of each view. Below, you will find three things:
 1. An image of the small snippet of code on one of the view controllers.
+
+![Code for Network Connection](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/26c0b864799e5c709a58c10432636c2d86c970af/Pictures/Screenshot%202023-11-05%20at%209.17.51%20PM.png)
+
 2. A video of what happens when the connectivity works fine. 
+The video can be found in the following link: 
+
+https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Coonectivity.mov
+
 3. A video of what happens when there is no connectivity. 
+
 
 # Implemented Local Storage Strategies
 
