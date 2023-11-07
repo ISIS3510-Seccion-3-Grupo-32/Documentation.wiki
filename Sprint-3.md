@@ -35,6 +35,8 @@ However, if he clicks on "Retry" and his connection is back, he will be relocate
 
 Implement 6 business questions (BQ). These questions are different from the BQs from Sprint 2. (This is evaluated during the Viva voce)
 
+* **Type 1:** What are the statistics of use of our app per day, per week and per month?
+
 * **Type 1:** What is the frequency of user-reported bugs in a day?
 
 * **Type 3:** What is the most used functionality of the app this past week?
