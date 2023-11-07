@@ -32,7 +32,7 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 * **Type 2:** which neighborhood has the most felonies?
 * **Type 2:** how close was the last crime committed?
 
-![type2Questions](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/101802877/5c1a8bed-7376-41fe-a639-0e98519b7c7b)
+<img width="185" alt="type2Questions(1)" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/101802877/b9965f1d-dbb9-4fa5-83ce-c4cadc299791">
 
 * **Type 3:** What is the most used functionality of the app this past week?
 
