@@ -96,8 +96,6 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 
 # Eventual Connectivity Solutions
 
-Design solutions with eventual connectivity strategies and argue your choices. You must describe which eventual connectivity scenarios are you going to manage. Moreover, you should describe your eventual connectivity scenarios and show how the app behaves on them
-
 Our Connectivity Solutions are based on constantly communicating to the user about their connection. That way, the anti-patterns are avoided, as the user knows, for example, why the map is blurry.
 
 ## Android 
@@ -121,15 +119,13 @@ https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/101802877/62
 ## IOS
 
 In IOS we created a file named Repository. In this file we handle the connectivity using Network, an IOS library which we imported. The code can be seen in the following image: 
+
 ![Code for Network Connection](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/26c0b864799e5c709a58c10432636c2d86c970af/Pictures/Screenshot%202023-11-05%20at%209.17.51%20PM.png)
 
 This is the main file where the network method is located. Then each controller calls this file to check the network connection of each view. Below, you will find three things:
 1. An image of the small snippet of code on one of the view controllers.
 2. A video of what happens when the connectivity works fine. 
 3. A video of what happens when there is no connectivity. 
-
-## Android
-
 
 # Implemented Local Storage Strategies
 
@@ -149,7 +145,6 @@ In Android we used preferences to store elements like the Crime Report that the 
 
 # Implemented Multi-Threading Strategies
 ## Android
-
 
 A thread for constantly updating map location
 
@@ -177,14 +172,11 @@ As a whole the strategy is to reduce overhead, which means minimizing usage with
 In IOS for our users' profile picture the image is cached with the strategy cached on network response. This means that the network is asked to retrieve the image and then it is duplicated in cache.
 
 
-
 ## Android
 
 For the information that the users gets from the Backend about the Neighborhood with more counts of felonies we use a cache to save the data and dont have to check inside the database unless the data has changed.
 
 ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/7a1ec5e6-5b3e-44a2-be78-7393c1ce82dc)
-
-
 
 # Ethics Component
 
