@@ -63,8 +63,29 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 
 # List of Implemented Functionality
 
-* Features of old
-* New Features
+* Loading Screen
+* Log In
+* Register
+* Map location
+* Pre-saved locations
+* Edit pre-saved locations
+* Directions to pre-saved locations
+* Directions to new locations
+* Estimated time for arrival to destination
+* Report a crime at your location
+* Light/Dark Mode
+* Turn On/Off Notifications
+* Change App Volume
+* Change app language
+* Save settings
+* Send suggetions
+* Send complaints
+* Access profile
+* Change profile picture
+* Take picture for profile picture
+* Upload profile picture from device
+* View travel history
+* Sign out of account
 
 # Eventual Connectivity Solutions
 
