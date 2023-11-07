@@ -64,6 +64,10 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 
 * **Type 4:** What are the biggest trends in tourism movement that can be seen through the app?
 
+
+* **Type 5:** In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) are most of the crime classified?
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/In%20which%20of%20the%20four%20categories%20(felonies%2C%20misdemeanors%2C%20felony-misdemeanors%2C%20and%20infractions)%20are%20most%20of%20the%20crime%20classified%3F.png)
+
 * **Type 5:** In which neighborhoods is most of the crime happening?
 
 ![Crime Happening](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/In%20which%20neighborhoods%20is%20most%20of%20the%20crime%20happening%3F.png)
