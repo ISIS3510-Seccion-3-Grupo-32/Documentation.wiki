@@ -38,6 +38,7 @@ https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/101802877/62
 Implement 6 business questions (BQ). These questions are different from the BQs from Sprint 2. (This is evaluated during the Viva voce)
 
 * **Type 1:** What are the statistics of use of our app per day, per week and per month?
+
 ![What are the statistics of use of our app per day, per week and per month?](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/What%20are%20the%20statistics%20of%20use%20of%20our%20app%20per%20day%2C%20per%20week%20and%20per%20month%3F.png)
 
 * **Type 1:** What is the frequency of user-reported bugs in a day?
