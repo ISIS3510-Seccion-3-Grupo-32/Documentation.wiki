@@ -43,7 +43,7 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 
 * **Type 1:** What is the frequency of user-reported bugs in a day?
 
-* **Type 2:** Wich neighborhood has the most felonies?
+* **Type 2:** which neighborhood has the most felonies?
 
 ![Imagen de WhatsApp 2023-11-06 a las 21 06 43_e64f89ed](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/86301b26-e809-4eb4-b38a-ec1f0e425b66)
 
