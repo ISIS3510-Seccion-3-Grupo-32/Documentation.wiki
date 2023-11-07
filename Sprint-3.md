@@ -42,6 +42,13 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 
 * **Type 1:** What is the frequency of user-reported bugs in a day?
 
+* **Type 2:** Wich neighborhood has the most felonies?
+
+![Imagen de WhatsApp 2023-11-06 a las 21 06 43_e64f89ed](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/86301b26-e809-4eb4-b38a-ec1f0e425b66)
+
+In Android we show the neighborhood with the most felonies, we gather the information from the open report of the user and we classify it in the category that is correct using a model inside a GCP Function, then we analize the reports and get the neighborhoodwith the most felonies and dispay that in the main screen.
+
+
 * **Type 3:** What is the most used functionality of the app this past week?
 
 ![What is the most used functionality of the app this past week?](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/What%20is%20the%20most%20used%20functionality%20of%20the%20app%20this%20past%20week%3F.png)
