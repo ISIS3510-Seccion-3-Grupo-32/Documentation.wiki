@@ -47,9 +47,9 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 
 ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/How%20many%20crimes%20have%20been%20committed%20in%20each%20address%3F.png)
 
-* **Type 4:** After what distance, do most users of the app prefer to use public transportation instead of walking?
+* **Type 4:** Which locality has the least amount of crimes?
 
-* **Type 4:** What are the biggest trends in tourism movement that can be seen through the app?
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Which%20locality%20has%20the%20least%20amount%20of%20crimes%3F.png)
 
 
 * **Type 5:** In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) are most of the crime classified?
