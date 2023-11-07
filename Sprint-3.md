@@ -8,7 +8,10 @@ Our Connectivity Solutions are based on constantly communicating to the user abo
 
 In Flutter/Dart, every time that the user tries to go to another view or use a function that needs Internet (such as submitting data) we first check the state of the user connection. If the user has an active connection, we allow the change of view or the activity to proceed. Otherwise, we relocate the user to the "NoConnectiviyView", that you can see below. 
 
-![NoConnectivityView](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/101802877/78c81d79-a805-4c5e-a877-7dd58452a1da)
+
+![NoConnectivityView(1)(1)](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/101802877/71cabf64-f7f4-4df8-95cc-d6720927d0d2)
+
+
 
 On this view, the user is noticed that he is not connected to Internet. It is heavily suggested that he clicks on the "Retry" button once his connection is back. If he clicks on "Retry" but he still isn't connected, a pop-up will appear explaining more in details that he has to connect to Internet first and he will stay stuck on the same view. 
 However, if he clicks on "Retry" and his connection is back, he will be relocated to the view of what he was doing previously, with the information (input he had already typed in) saved, in most cases. In the following video, you can see the realization of this scenario.
