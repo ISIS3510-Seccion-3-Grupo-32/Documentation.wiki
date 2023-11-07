@@ -132,8 +132,6 @@ The video can be found in the following link:
 
 https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Coonectivity.mov
 
-3. A video of what happens when there is no connectivity. 
-
 
 # Implemented Local Storage Strategies
 
