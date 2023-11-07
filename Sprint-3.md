@@ -29,8 +29,11 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 
 ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/What%20is%20the%20most%20reported%20bug%20category%3F.png)
 
-* **Type 2:** which neighborhood has the most felonies?
-* **Type 2:** how close was the last crime committed?
+* **Type 2:** Which neighborhood has the most felonies?
+
+<img width="185" alt="type2Questions(1)" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/101802877/b9965f1d-dbb9-4fa5-83ce-c4cadc299791">
+
+* **Type 2:** How close was the last crime committed?
 
 <img width="185" alt="type2Questions(1)" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/101802877/b9965f1d-dbb9-4fa5-83ce-c4cadc299791">
 
