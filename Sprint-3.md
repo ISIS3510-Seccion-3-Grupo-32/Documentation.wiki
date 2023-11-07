@@ -161,7 +161,7 @@ In Android we use Futures to manage the requests we make to get information from
 
 Also, we didn't manage directly isolates. We used computes instead, in order to create a worker thread whenever a heavy computation takes place, and killing it when the computation finishes. For example, by storing the data locally, and making the necessary validations.
 
-<img width="319" alt="image" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/c942b770-4d1c-482f-a65e-01e5f656dc65">
+<img width="700" alt="image" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/c942b770-4d1c-482f-a65e-01e5f656dc65">
 
 
 ## IOS
