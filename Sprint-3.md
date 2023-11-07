@@ -69,6 +69,7 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 * Map location
 * Pre-saved locations
 * Edit pre-saved locations
+* Directions to last travels from history
 * Directions to pre-saved locations
 * Directions to new locations
 * Estimated time for arrival to destination
@@ -78,7 +79,7 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 * Change App Volume
 * Change app language
 * Save settings
-* Send suggetions
+* Send suggestions
 * Send complaints
 * Access profile
 * Change profile picture
@@ -86,6 +87,9 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 * Upload profile picture from device
 * View travel history
 * Sign out of account
+* Reload last page when Internet connection was lost
+* View closest incident
+* View most dangerous neighborhood
 
 # Eventual Connectivity Solutions
 
