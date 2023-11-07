@@ -1,20 +1,4 @@
-# Eventual Connectivity Solutions
 
-Design solutions with eventual connectivity strategies and argue your choices. You must describe which eventual connectivity scenarios are you going to manage. Moreover, you should describe your eventual connectivity scenarios and show how the app behaves on them
-
-Our Connectivity Solutions are based on constantly communicating to the user about their connection. That way, the anti-patterns are avoided, as the user knows, for example, why the map is blurry.
-
-## Android 
-
-In Flutter/Dart, every time that the user tries to go to another view or use a function that needs Internet (such as submitting data) we first check the state of the user connection. If the user has an active connection, we allow the change of view or the activity to proceed. Otherwise, we relocate the user to the "NoConnectiviyView", that you can see below. 
-
-![NoConnectivityView(2)](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/101802877/ca501d4c-e0f1-4eef-91f2-f7446c2bffda)
-
-On this view, the user is noticed that he is not connected to Internet. It is heavily suggested that he clicks on the "Retry" button once his connection is back. If he clicks on "Retry" but he still isn't connected, a pop-up will appear explaining more in details that he has to connect to Internet first and he will stay stuck on the same view. 
-However, if he clicks on "Retry" and his connection is back, he will be relocated to the view of what he was doing previously, with the information (input he had already typed in) saved, in most cases. In the following video, you can see the realization of this scenario.
-
-
-https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/101802877/62ca5ad9-09c6-4518-97b5-c27434658f43
 
 
 # Implemented Business Questions for Sprint 3
@@ -82,6 +66,28 @@ Implement 6 business questions (BQ). These questions are different from the BQs 
 * Features of old
 * New Features
 
+# Eventual Connectivity Solutions
+
+Design solutions with eventual connectivity strategies and argue your choices. You must describe which eventual connectivity scenarios are you going to manage. Moreover, you should describe your eventual connectivity scenarios and show how the app behaves on them
+
+Our Connectivity Solutions are based on constantly communicating to the user about their connection. That way, the anti-patterns are avoided, as the user knows, for example, why the map is blurry.
+
+## Android 
+
+In Flutter/Dart, every time that the user tries to go to another view or use a function that needs Internet (such as submitting data) we first check the state of the user connection.
+
+![Imagen de WhatsApp 2023-11-06 a las 22 44 37_5e83c09d](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/dc0eeaa1-5d4c-43fe-9ee0-9c947923fad0)
+
+If the user has an active connection, we allow the change of view or the activity to proceed. Otherwise, we relocate the user to the "NoConnectiviyView", that you can see below. 
+
+![NoConnectivityView(2)](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/101802877/ca501d4c-e0f1-4eef-91f2-f7446c2bffda)
+
+On this view, the user is noticed that he is not connected to Internet. It is heavily suggested that he clicks on the "Retry" button once his connection is back. If he clicks on "Retry" but he still isn't connected, a pop-up will appear explaining more in details that he has to connect to Internet first and he will stay stuck on the same view. 
+However, if he clicks on "Retry" and his connection is back, he will be relocated to the view of what he was doing previously, with the information (input he had already typed in) saved, in most cases. In the following video, you can see the realization of this scenario.
+
+
+https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/101802877/62ca5ad9-09c6-4518-97b5-c27434658f43
+
 # Implemented Eventual Connectivity Strategies
 
 ## IOS
@@ -119,9 +125,13 @@ In Android we used preferences to store elements like the Crime Report that the 
 
 A thread for constantly updating map location
 
-In Android we use Futures to manage the requests we make to get information from different places of the Pipeline, as is show there the future promises that he'll get a response from the URL Request that's being made to the Cloud Platform, once the yget the response they decode it and get the neighborhood with the most felonies.
+In Android we use Futures to manage the requests we make to get information from different places of the Pipeline, as is show there the future promises that he'll get a response from the URL Request that's being made to the Cloud Platform, once the get the response they decode it and get the neighborhood with the most felonies.
 
 ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/dfb6160b-9a7d-4ddd-a7f0-85d2afad945a)
+
+Also, we didn't manage directly isolates. We used computes instead, in order to create a worker thread whenever a heavy computation takes place, and killing it when the computation finishes. For example, by storing the data locally, and making the necessary validations.
+
+<img width="319" alt="image" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/c942b770-4d1c-482f-a65e-01e5f656dc65">
 
 
 ## IOS
