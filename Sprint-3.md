@@ -130,6 +130,12 @@ In IOS for our users' profile picture the image is cached with the strategy cach
 
 ## Android
 
+For the information that the users gets from the Backend about the Neighborhood with more counts of felonies we use a cache to save the data and dont have to check inside the database unless the data has changed.
+
+![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/7a1ec5e6-5b3e-44a2-be78-7393c1ce82dc)
+
+
+
 # Ethics Component
 
 [Link to Video](https://youtu.be/_SwT-XWRS-g)
