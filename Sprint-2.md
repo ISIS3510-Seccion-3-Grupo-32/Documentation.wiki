@@ -10,17 +10,17 @@ For our Analytics Persona we've developed a view for the number of occurrences o
 
 This process was developed by integrating our firebase database with GCP buckets, creating a job that exports the data registered by the users. After this jobs finishes, the data is moved to BigQuery tables, where our PowerBi Dashboard consumes the data, and display its to the user.
 
+* **Type 2:** Question: What is the distance between the user and the closest report made in the last day?
+
+Implementation can be seen in the following picture. In this a user upon opening the app can visualize this information of nearest report made.
+
+![Imagen de WhatsApp 2023-10-03 a las 21 12 50_58b279ec](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/ab73974a-7331-459c-9a6d-a9d66e8e9f2f)
+
 * **Type 3:** Are users requesting any specific features that we haven't implemented?
 
 For this we have included a PQRS form, within the App there is link to this form. Therein through the Suggestions users can request specific features that they might need. This way we can compile their requests and recognize if they are requesting features, and if so, which ones. The following is an example of what the forms looks like with one sample answer from the developers side.
 
 ![example](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint2/PQRS%20forms.png)
-
-* **Type 5:** Question: What is the distance between the user and the closest report made in the last day?
-
-Implementation can be seen in the following picture. In this a user upon opening the app can visualize this information of nearest report made.
-
-![Imagen de WhatsApp 2023-10-03 a las 21 12 50_58b279ec](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/ab73974a-7331-459c-9a6d-a9d66e8e9f2f)
 
 Secondly are the Business Questions implemented with the help of Firebase:
 
