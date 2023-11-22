@@ -2,6 +2,98 @@
 
 Propose and justify the value proposition of your app basing on your implemented features, implemented business questions, proposed revenue model, and collected data
 
+## Selected Problem
+
+Whether you are a native or foreigner, a resident or visitor, navigating through Bogota is always a challenge. This is due to two main factors: traffic and safety concerns. Currently, there are some apps that exist to relieve the pain point of taking the shortest route time (where the user can choose if its shortest the shortest route in terms of travel time or distance), such as Waze or Google Maps. Nonetheless, there are no apps that show the safest route to take, or that eliminate routes that are considered dangerous, even if they promise the shortest travel time, whether it is by foot, car, bus, taxi or public transportation. This poses a risk, specifically a safety risk, since individuals can end up going through an unsafe area, where the overall likelihood of a crime being committed is higher, all due to a lack of awareness.
+
+## Proposed Solution
+
+To be able to relieve the pain point posed in the problem previously explained, our solution consists on creating a map-centric mobile app that offers a comprehensive response to the safety worries in Bogotá. This is achieved by providing two main key features; displaying safety heat maps of Bogota (based on government data and user data) and recommending routes for users to reach there destination through the safe areas highlighted in the display heat map. Since we are aware that insecurity in a city is ever-changing, the app will have constantly updated information, by both of the previously mentioned sources, so that the information displayed is always up to date.
+
+
+### Revenue Model
+
+The revenue model for our app will primarily rely on two different activities: 
+
+The first is an advertising approach which is called pay-per-view (PPV). This model consists on advertisers paying for each time their ad is displayed to a user. Since the app is made to be used by users of all ages, clear advertising guidelines will be established to ensure that only suitable and appropriate content is shown. To ensure this, content that is intended for adults (18+) and  any advertisements related to illegal substances will be prohibited. 
+
+The objective of this revenue model is to allow companies from various industries, including retail, food, hospitality, and more, to advertise on the platform. The cost-per-view (CPV) for advertisers will be determined based on factors such as ad placement, targeting options, and the visibility of the ad within the app. 
+
+This approach ensures that our app remains user-friendly and safe for individuals of all ages, including those under 18 who will use the app. It is important to note that not all of the app's interfaces will have ads, just one of the interfaces, specifically the one that shows the user the route to take. Additionally, the idea is that users will get advertisements of companies that are in their route, and shown as toasts type ads or banner type ads (that close instantly after a certain amount of time) at the top of the phone. This ad will only appear when the user is 1 mile away from where the company is located.
+
+The second approach will consist on data monetization. Based on the type 4 business questions that we have established (and those that we think about along the way), the idea is that we are able to sell anonymized users data that follows the privacy agreements and SLA which our users signed with our users. 
+
+Based on this, we created this revenue model with our predicted earnings. This model, and the following cost model, are both made taking into account that the predicted launch date is at the start of the 3rd quarter. 
+
+![RevenueModel](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/Sprint1/Cost%26Revenue/Revenue%20Model.png)
+
+### Cost Model 
+
+When creating the cost value we thought of 3 basic components: the work force, the platform cost of where the would be launched, and the cost of the infrastructure. 
+
+Work force: 
+> Business Analyst Jr
+	
+> Data Engineer Jr. 	
+
+> Developer Jr.
+
+> Data Scientist Jr. 	
+
+> (QA Engineer) Tester Jr.	
+
+> Software Developer
+
+> UI/UX Designer	
+
+> Senior Software Developer / Project Manager
+
+Platforms: 
+	
+> App Store	
+
+> Google Store	
+
+Infrastructure: 
+> Azure SQL Data Base 	
+
+> Azure App Services	
+
+> Azure Virtual Machines
+
+Based on this, and the fact that we took into account that the company developing the app was medium-sized, we came up with the following cost model. 
+
+![Cost Model](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/Sprint1/Cost%26Revenue/Cost%20Model.png)
+
+This model shows by quarter how much the company would spend on each person in the work force, for the subscription in each platform and how much we would pay azure for its services.
+
+Additionally, we also made this model, which shows the total cost per quarter. 
+
+![CostPerQuarter](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/Sprint1/Cost%26Revenue/Cost%20Model%20by%20Quarter.png)
+
+> It is important to take into account that to calculate the total cost of azure we used the azure calculator found in the following link: https://azure.microsoft.com/en-us/pricing/calculator/?ef_id=_k_Cj0KCQjwgNanBhDUARIsAAeIcAvkG3Q4hTy3WNUV-5Cqrr5e-IjikSpTIyNv0LF_mWoYRTcPy6O7m_0aAmQUEALw_wcB_k_&OCID=AIDcmm3804ythc_SEM__k_Cj0KCQjwgNanBhDUARIsAAeIcAvkG3Q4hTy3WNUV-5Cqrr5e-IjikSpTIyNv0LF_mWoYRTcPy6O7m_0aAmQUEALw_wcB_k_&gclid=Cj0KCQjwgNanBhDUARIsAAeIcAvkG3Q4hTy3WNUV-5Cqrr5e-IjikSpTIyNv0LF_mWoYRTcPy6O7m_0aAmQUEALw_wcB
+
+> Furthermore, for the average cost of each person in the workforce we used various links to calculate this value, including: 
+
+> https://co.talent.com/salary?job=tester#:~:text=%C2%BFCu%C3%A1nto%20gana%20un%20Tester%20en%20Colombia%3F&text=El%20salario%20tester%20promedio%20en%20Colombia%20es%20de%20%2433.000.
+
+> https://orientacion.universia.net.co/infodetail/orientacion/orientacion_vocacional/cuanto-ganan-los-desarrolladores-de-softwares-en-colombia-6730.html
+
+> https://uniandes.hcmifactum.com/#/login
+
+> Finally, to know how much each platform cost annually, we used the following link: https://www.spaceotechnologies.com/blog/cost-to-put-app-on-app-store/
+
+In conclusion, this is the expected revenue vs cost model of the two years. As expected, there is a loss at the beginning, since the app hasn't been launched yet, but as after the launch, the revenue will slowly start to surpass the expenses. 
+
+![Revenue vs Cost](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/Sprint1/Cost%26Revenue/Cost%20vs%20Revenue%20Model.png)
+
+> For a more detailed explanation of the models, you can refer to the following [excel](https://github.com/Gabrielap000/Moviles-Seccion-3-Grupo-32/blob/main/Fotos%20e%20Imagenes/Sprint1/Cost%26Revenue/Cost%20and%20Revenue%20Model.xlsx)
+  
+
+## Value Proposal
+
+According to Micheal Skok, the value proposition is "a positioning statement that explains what benefit you provide for who and how you do it uniquely well. It describes your target buyer, the pain point you solve, and why you’re distinctly better than the alternatives." Taking this into account the problem and solution, out value proposition would be the following: "Our app is the safest way to navigate and travel through Bogota, the capital city of Colombia. We do this by providing real-time safety heat maps that are made from data by both government sources and user inputs, ensuring the safest way to travel through the city. The recommended routes are meant to be able to guide you safely to your destination, giving you piece of mind. Your safety is our priority "
+
 
 # Micro-Optimization Strategies
 
