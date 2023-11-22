@@ -120,23 +120,19 @@ a. If you are a group of X, you should implement X views in total; each of you m
 
 For Sprint 2 we presented views for Log In, Registration, Home Screen and History of Travels View. Since then we have implemented many more, we will look at them by small groups, or individually, according to similarities.
 
-First of all we have included a toolbar in every view that looks like this:
-![toolbar](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/toolbar.png)
+First of all we have included a toolbar in every view and the home view it has been improved. As far as new views we have a new options view, accessible from the toolbar from the three lines.  They look like this:
 
-Now, for the home view it has been improved to look like this:
-![homeview](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/homeview.png)
 
-As far as new views we have a new options view, accessible from the toolbar from the three lines.
+Toolbar             |  Home View |  Options Addresses
+:-------------------------:|:-------------------------:|:-------------------------:
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/toolbar.png)  |  ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/homeview.png) | ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/optionsView.png)
 
-![OPTIONS](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/optionsView.png)
+If within the options view the user selects settings the Settings View will be visible. Then if the profile is chosen the following view comes up, where the use can select a profile picture. If within the profile view the user wants to change addresses then the following view will appear.
 
-Then if the profile is chosen the following view comes up, where the use can select a profile picture.
+Settings View           |  Profile View          |  Change Addresses
+:-------------------------:|:-------------------------:|:-------------------------:
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/settingsView.png)  |  ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/profileView.png) |  ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/changeAddressView.png) 
 
-![profile](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/profileView.png)
-
-If within the profile view the user wants to change addresses then the following view will appear:
-
-![settings](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/changeAddressView.png)
 
 We also have the following three options in the options view, which are similar views, but serve very different functions.
 
