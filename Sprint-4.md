@@ -99,11 +99,56 @@ According to Micheal Skok, the value proposition is "a positioning statement tha
 
 Design, implement and justify micro-optimization strategies within the app. For this you have to first evaluate the performance using the profiling tool before the micro-optimization implementation, then implement the optimization, finally use the profiling tool again to test the modified features. 
 
+## IOS
+
+For iOS we implemented several ...
+
+## Android
+
+
+
 # Views
+
 
 Implement X views in total (these views have to be different from the ones implemented in Sprint 2). 
 
 a. If you are a group of X, you should implement X views in total; each of you must implement one.
+
+
+
+## IOS
+
+For Sprint 2 we presented views for Log In, Registration, Home Screen and History of Travels View. Since then we have implemented many more, we will look at them by small groups, or individually, according to similarities.
+
+First of all we have included a toolbar in every view that looks like this:
+![toolbar](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/toolbar.png)
+
+Now, for the home view it has been improved to look like this:
+![homeview](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/homeview.png)
+
+As far as new views we have a new options view, accessible from the toolbar from the three lines.
+
+![OPTIONS](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/optionsView.png)
+
+Then if the profile is chosen the following view comes up, where the use can select a profile picture.
+
+![profile](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/profileView.png)
+
+If within the profile view the user wants to change addresses then the following view will appear:
+
+![settings](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/changeAddressView.png)
+
+We also have the following three options in the options view, which are similar views, but serve very different functions.
+
+Report Bug view            |  Report Suggestion View          |  Report Crime View
+:-------------------------:|:-------------------------:|:-------------------------:
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/reportBugView.png)  |  ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/reportSuggestionView.png) |  ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/reportcrimeview.png) 
+
+Finally, we have added a loading view, which the user will see while the app starts running
+
+![main](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/mainview.png)
+
+## Android
 
 # Functionalities and design details
 
