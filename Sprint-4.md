@@ -148,21 +148,95 @@ Finally, we have added a loading view, which the user will see while the app sta
 
 # Functionalities and design details
 
-
-List all the functionalities and design details that you implemented for this sprint, in the WIKI. If you do not do this, you are not enabled to present the oral exam and you are going to score 0 in the deliverable and Oral Exam. This includes:
+## List of all functionalities
 
 a. List all the features that you will deliver in this sprint (including those that you already had in Sprint 2, You should differentiate which functionalities correspond to Sprint2 , which to sprint 3 and which to sprint 4).
 
+* Loading Screen
+* Log In
+* Register
+* Map location
+* Pre-saved locations
+* Edit pre-saved locations
+* Directions to last travels from history
+* Directions to pre-saved locations
+* Directions to new locations
+* Estimated time for arrival to destination
+* Report a crime at your location
+* Light/Dark Mode
+* Turn On/Off Notifications
+* Change App Volume
+* Change app language
+* Save settings
+* Send suggestions
+* Send complaints
+* Access profile
+* Change profile picture
+* Take picture for profile picture
+* Upload profile picture from device
+* View travel history
+* Sign out of account
+* Reload last page when Internet connection was lost
+* View closest incident
+* View most dangerous neighborhood
+* Register birth date using a calendar picker
+* Hide or show password input
+
+## New Business Questions
+
 b. Specify what are your BQs for this sprint (You should differentiate which BQs correspond to Sprint 2, which to sprint 3 and which to sprint 4).
+
+## Eventual Connectivity Strategies
 
 c. Specify what is your eventual connectivity strategy(ies).
 
+## IOS
+
+In IOS we created a file named Repository. In this file we handle the connectivity using Network, an IOS library which we imported. The code can be seen in the following image: 
+
+![Code for Network Connection](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/26c0b864799e5c709a58c10432636c2d86c970af/Pictures/Screenshot%202023-11-05%20at%209.17.51%20PM.png)
+
+This is the main file where the network method is located. Then each controller calls this file to check the network connection of each view. Below, you will find three things:
+1. An image of the small snippet of code on one of the view controllers.
+
+![Code for Network Connection](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/26c0b864799e5c709a58c10432636c2d86c970af/Pictures/Screenshot%202023-11-05%20at%209.17.51%20PM.png)
+
+2. A video of what happens when the connectivity works fine. 
+The video can be found in the following link: 
+
+https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Coonectivity.mov
+
+## Local Storage Strategies
+
 d. Specify what is your local storage strategy(ies).
+
+### IOS
+
+In IOS, we dealt with small things that did not take up a lot of storage in local storage. There are 2 categories that we saved in the local storage; system settings and saved addresses (that are a maximum of four.) Below part of the code of how the local storage is handled can be seen below in the second category that was mentioned. 
+
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/ChangeAddressViewController.png)
+
+## Multi-threading Strategies
 
 e. Specify what is your multi-threading strategy(ies).
 
+### IOS
+
+Multi-threading in IOS uses the Grand Central Dispatch, which is a centralized and user friendly way to handle concurrency and multi-threading. We use it often in IOS, the following code is just one example.
+
+![async](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint3/multithreading_async.png)
+
+As a whole the strategy is to reduce overhead, which means minimizing usage without harming performance or leading to bugs. The code uses main.asyncAfter which is executed in the main thread and after 7 seconds goes to the log in view or the home view as necessary. It is done in the main thread because it changes the UI which can only be handled by the main thread of the app.
+
+## Caching Strategies
+
 f. Specify what is your caching strategy(ies).
 
+### IOS
+
+In IOS for our users' profile picture the image is cached with the strategy cached on network response. This means that the network is asked to retrieve the image and then it is duplicated in cache. Here we have one view, our profile view, where the user can choose to put a personalized image, that they can upload via there camara role or take a picture, to not use the icon anymore. 
+
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Image.png)
 
 # Ethics Component
 
