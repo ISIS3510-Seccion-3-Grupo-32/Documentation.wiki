@@ -146,6 +146,30 @@ Finally, we have added a loading view, which the user will see while the app sta
 
 ## Android
 
+
+For Sprint 2 we presented views for Detailed Report, Choose Destination, No conectivity and App Status Report View. 
+
+
+
+Detailed Report| Select Destination|  No Conectivity
+:-------------------------:|:-------------------------:|:-------------------------:
+![Imagen de WhatsApp 2023-11-27 a las 21 08 27_69fd4d73](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/30c43256-5be1-420d-b623-16d129b7fb59)  |  ![Imagen de WhatsApp 2023-11-27 a las 19 43 36_a0f6d5ab](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/e212d74e-51b1-4fee-bd27-a45fccb655c2)| ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/optionsView.png)
+
+Settings View           |  Profile View          |  Change Addresses
+:-------------------------:|:-------------------------:|:-------------------------:
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/settingsView.png)  |  ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/profileView.png) |  ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/changeAddressView.png) 
+
+
+We also have the following three options in the options view, which are similar views, but serve very different functions.
+
+Report Bug view            |  Report Suggestion View          |  Report Crime View
+:-------------------------:|:-------------------------:|:-------------------------:
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/reportBugView.png)  |  ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/reportSuggestionView.png) |  ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/reportcrimeview.png) 
+
+Finally, we have added a loading view, which the user will see while the app starts running
+
+![main](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/mainview.png)
+
 # Functionalities and design details
 
 ## List of all functionalities
