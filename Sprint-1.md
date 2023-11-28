@@ -175,10 +175,10 @@ Type two questions are "focused on improving the user experience in the daily us
 
 >>  Resource used to understand the classification of crimes: https://open.lib.umn.edu/criminallaw/chapter/1-4-classification-of-crimes/#:~:text=Crimes%20are%20generally%20graded%20into,element%20affects%20a%20crime's%20grading.
 
-* Which streets have the highest rate of crime classified?
+* Which neighborhoods have the highest rate of crime classified?
 > In the first interface, the heat-map which shows all of Bogota, one of the most important outputs is which streets have the highest rate of crime. 
 
-* Which streets have the highest rate of crime classified as felonies? 
+* Which neighborhoods have the highest rate of crime classified as felonies? 
 > Additionally to what was stated in the previous answer, the user should also be able to choose if the heat map is based on amount of crimes in general, or if it should only focus on crimes of a specific category, making the overall heat map change for the user depending on this choice. They should be able to choose, what their default heat map is.
 
 ## Type 3 (Features analysis)
