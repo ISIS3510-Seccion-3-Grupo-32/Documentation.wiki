@@ -153,22 +153,12 @@ For Sprint 2 we presented views for Detailed Report, Choose Destination, No cone
 
 Detailed Report| Select Destination|  No Conectivity
 :-------------------------:|:-------------------------:|:-------------------------:
-![Imagen de WhatsApp 2023-11-27 a las 21 08 27_69fd4d73](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/30c43256-5be1-420d-b623-16d129b7fb59)  |  ![Imagen de WhatsApp 2023-11-27 a las 19 43 36_a0f6d5ab](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/e212d74e-51b1-4fee-bd27-a45fccb655c2)| ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/optionsView.png)
+![Imagen de WhatsApp 2023-11-27 a las 21 08 27_69fd4d73](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/30c43256-5be1-420d-b623-16d129b7fb59)  |  ![Imagen de WhatsApp 2023-11-27 a las 19 43 36_a0f6d5ab](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/e212d74e-51b1-4fee-bd27-a45fccb655c2)| ![Imagen de WhatsApp 2023-11-28 a las 13 13 10_f74d3173](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/76caf274-4dee-4863-99b2-4fa647e19d57)
 
-Settings View           |  Profile View          |  Change Addresses
-:-------------------------:|:-------------------------:|:-------------------------:
-![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/settingsView.png)  |  ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/profileView.png) |  ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/changeAddressView.png) 
+App Problem Report        |  Travel Schedule          
+:-------------------------:|:-------------------------:
+![Imagen de WhatsApp 2023-11-28 a las 13 13 10_83c10651](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/d7f394da-a7b6-4248-b1f7-349bdd85faae)  |  ![Imagen de WhatsApp 2023-11-27 a las 19 43 36_20152717](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/599c688c-cfc1-4495-9962-890db2ec94a8) 
 
-
-We also have the following three options in the options view, which are similar views, but serve very different functions.
-
-Report Bug view            |  Report Suggestion View          |  Report Crime View
-:-------------------------:|:-------------------------:|:-------------------------:
-![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/reportBugView.png)  |  ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/reportSuggestionView.png) |  ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/reportcrimeview.png) 
-
-Finally, we have added a loading view, which the user will see while the app starts running
-
-![main](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/mainview.png)
 
 # Functionalities and design details
 
