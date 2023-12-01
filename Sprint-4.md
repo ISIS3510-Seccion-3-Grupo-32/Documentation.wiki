@@ -109,13 +109,6 @@ For iOS we implemented several ...
 
 # Views
 
-
-Implement X views in total (these views have to be different from the ones implemented in Sprint 2). 
-
-a. If you are a group of X, you should implement X views in total; each of you must implement one.
-
-
-
 ## IOS
 
 For Sprint 2 we presented views for Log In, Registration, Home Screen and History of Travels View. Since then we have implemented many more, we will look at them by small groups, or individually, according to similarities.
