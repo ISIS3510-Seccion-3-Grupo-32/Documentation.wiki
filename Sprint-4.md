@@ -140,7 +140,7 @@ Finally, we have added a loading view, which the user will see while the app sta
 ## Android
 
 
-For Sprint 2 we presented views for Detailed Report, Choose Destination, No conectivity and App Status Report View. 
+For Sprint 3 we presented views for Detailed Report, Choose Destination, No conectivity and App Status Report View. 
 
 
 
