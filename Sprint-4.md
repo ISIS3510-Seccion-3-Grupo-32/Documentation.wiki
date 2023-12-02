@@ -203,7 +203,6 @@ a. List all the features that you will deliver in this sprint (including those t
 * Register birth date using a calendar picker
 
 ## Sprint 4
-* Report a crime at your location
 * Sign out of account
 * Get Information About The Neigborhood With Most Crime Reports
 * Light/Dark Mode
