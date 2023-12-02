@@ -157,21 +157,20 @@ Ranks OF Crime| Settings View| Select Destination Rout
 a. List all the features that you will deliver in this sprint (including those that you already had in Sprint 2, You should differentiate which functionalities correspond to Sprint2 , which to sprint 3 and which to sprint 4).
 
 * Loading Screen
-* Log In
-* Register
-* Map location
+
+
 * Pre-saved locations
 * Edit pre-saved locations
 * Directions to last travels from history
 * Directions to pre-saved locations
 * Directions to new locations
 * Estimated time for arrival to destination
-* Report a crime at your location
-* Light/Dark Mode
+
+
 * Turn On/Off Notifications
 * Change App Volume
 * Change app language
-* Save settings
+
 * Send suggestions
 * Send complaints
 * Access profile
@@ -179,12 +178,38 @@ a. List all the features that you will deliver in this sprint (including those t
 * Take picture for profile picture
 * Upload profile picture from device
 * View travel history
-* Sign out of account
-* Reload last page when Internet connection was lost
+
+
+
+
+
+
+
+## Android 
+
+## Sprint 2
+* Log In
+* Register
+* Map location
 * View closest incident
-* View most dangerous neighborhood
-* Register birth date using a calendar picker
 * Hide or show password input
+
+## Sprint 3 
+* Report a crime at your location
+* Get Information About The Neigborhood With Most Felonies
+* Reload last page when Internet connection was lost
+* Dont lose the information inside te reports when closing the app before sending it
+* Report Bugs inside the app
+* Register birth date using a calendar picker
+
+## Sprint 4
+* Report a crime at your location
+* Sign out of account
+* Get Information About The Neigborhood With Most Crime Reports
+* Light/Dark Mode
+* See the App In French, English Or Spanish
+* Save settings
+* AQUI FALTA LO QUE HACE CESAR
 
 ## New Business Questions
 
