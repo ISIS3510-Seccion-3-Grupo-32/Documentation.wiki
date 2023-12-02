@@ -247,7 +247,7 @@ In IOS for our users' profile picture the image is cached with the strategy cach
 
 # Ethics Component
 
-[Link to Video](https://youtu.be/_SwT-XWRS-g)
+[Link to Video](https://youtu.be/VIA6SobUG0o)
 
 # Final Remarks
 
