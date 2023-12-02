@@ -148,7 +148,7 @@ But for Sprint 4 we are adding new views
 
 Ranks OF Crime| Settings View| Select Destination Rout
 :-------------------------:|:-------------------------:|:-------------------------:
-![Imagen de WhatsApp 2023-11-27 a las 21 08 27_69fd4d73](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/30c43256-5be1-420d-b623-16d129b7fb59)  |  ![Imagen de WhatsApp 2023-11-27 a las 19 43 36_a0f6d5ab](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/e212d74e-51b1-4fee-bd27-a45fccb655c2)| ![Imagen de WhatsApp 2023-11-28 a las 13 13 10_f74d3173](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/76caf274-4dee-4863-99b2-4fa647e19d57)
+![Crime Ranks](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/Rankis%20of%20crime.jpg)  |  ![Settings View](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/Settings%20View.jpg)| Aqui va la foto de lo de Csar
 
 # Functionalities and design details
 
