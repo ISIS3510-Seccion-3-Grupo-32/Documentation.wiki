@@ -142,16 +142,13 @@ Finally, we have added a loading view, which the user will see while the app sta
 
 For Sprint 3 we presented views for Detailed Report, Choose Destination, No conectivity and App Status Report View. 
 
+But for Sprint 4 we are adding new views 
 
 
-Detailed Report| Select Destination|  No Conectivity
+
+Ranks OF Crime| Settings View| Select Destination Rout
 :-------------------------:|:-------------------------:|:-------------------------:
 ![Imagen de WhatsApp 2023-11-27 a las 21 08 27_69fd4d73](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/30c43256-5be1-420d-b623-16d129b7fb59)  |  ![Imagen de WhatsApp 2023-11-27 a las 19 43 36_a0f6d5ab](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/e212d74e-51b1-4fee-bd27-a45fccb655c2)| ![Imagen de WhatsApp 2023-11-28 a las 13 13 10_f74d3173](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/76caf274-4dee-4863-99b2-4fa647e19d57)
-
-App Problem Report        |  Travel Schedule          
-:-------------------------:|:-------------------------:
-![Imagen de WhatsApp 2023-11-28 a las 13 13 10_83c10651](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/d7f394da-a7b6-4248-b1f7-349bdd85faae)  |  ![Imagen de WhatsApp 2023-11-27 a las 19 43 36_20152717](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/599c688c-cfc1-4495-9962-890db2ec94a8) 
-
 
 # Functionalities and design details
 
