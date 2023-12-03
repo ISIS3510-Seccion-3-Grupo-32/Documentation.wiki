@@ -233,6 +233,8 @@ a. List all the features that you will deliver in this sprint (including those t
 
 * **Type 2:** Which neighborhood has the most felonies?
 
+* **Type2:** In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) are most of the crime classified?
+
 * **TYPE CESAR:** -AQUI FALTA LO DE CESAR EN EL SPRINT 3-
 
 ## Sprint 4
