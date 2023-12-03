@@ -291,6 +291,12 @@ In IOS, we dealt with small things that did not take up a lot of storage in loca
 
 ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/ChangeAddressViewController.png)
 
+### Android
+
+In Android we used Shared Preferences to store some information, Information Regarding the Configurations of each user, Values inside the Crime reports before being sent soy they dont dissapear, Location information of the user for the reports.
+
+![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/103c422c-bc45-404a-a9f8-fd413b702c39)
+
 ## Multi-threading Strategies
 
 e. Specify what is your multi-threading strategy(ies).
@@ -302,6 +308,15 @@ Multi-threading in IOS uses the Grand Central Dispatch, which is a centralized a
 ![async](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint3/multithreading_async.png)
 
 As a whole the strategy is to reduce overhead, which means minimizing usage without harming performance or leading to bugs. The code uses main.asyncAfter which is executed in the main thread and after 7 seconds goes to the log in view or the home view as necessary. It is done in the main thread because it changes the UI which can only be handled by the main thread of the app.
+
+### Android -CESAR-
+
+In Android we used different techniques of Multi-threading, using Futures with Awaits and Computes to ensure the main thread it's focused on displaying the app and for example the calls that we make to our backend and the awaiting for response from them are not a cause of the app being blocked to the user.
+
+![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/c1df2528-f08a-47a4-8d95-0a02474a6104)
+
+![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/347a7f9a-ba95-4b9e-b0a2-3a9ecb0adc57)
+
 
 ## Caching Strategies
 
