@@ -253,6 +253,8 @@ a. List all the features that you will deliver in this sprint (including those t
 
 * **Type 3:** What is the most commonly used sound volume since the feature was launched ? **
 
+* **Type: 3:** How many users use the functionalities for other devices enabled by the app (watch, headphones, etc)? What is the percentage of these users, taking into account the total of active users?
+
 * **Type 5:** As of today, what language is most used by the users ? **
 
 * **Type Cesar** -AQUI FALTA LO DE CESAR EN EL SPRINT 4-
