@@ -233,12 +233,14 @@ a. List all the features that you will deliver in this sprint (including those t
 
 * **Type 2:** Which neighborhood has the most felonies?
 
-* **Type2:** In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) are most of the crime classified?
+* **Type 2:** In which neighborhood was the last crime committed?
 
-* **TYPE CESAR:** -AQUI FALTA LO DE CESAR EN EL SPRINT 3-
+* **Type 2:** In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) are most of the crime classified?
+
+* **Type 3:** What is the most used functionality of the app this past week?
 
 ## Sprint 4
-* **Type 5:** Which is the Neigborhood with the most reports?
+* **Type 5:** Which is the neigborhood with the most reports?
 
 * **Type 3:** What is the percentage of usage of the dark mode in the last month ?
 
