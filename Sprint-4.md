@@ -212,7 +212,36 @@ a. List all the features that you will deliver in this sprint (including those t
 
 ## New Business Questions
 
-b. Specify what are your BQs for this sprint (You should differentiate which BQs correspond to Sprint 2, which to sprint 3 and which to sprint 4).
+## Android
+
+## Sprint 2
+
+* **Type 1:** What is the average app usage time per day?
+
+* **Type 2:** In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) is the crime classified?
+
+* **Type 3:** Which core functionality is being used in average less than 10 times in a week by the users?
+
+* **Type 3:** Which is the least used core functionality? How many times is it being used in a week?
+
+* **Type 3:** Are users requesting any specific features that we haven't implemented?
+
+* **Type 5:** Question: What is the distance between the user and the closest report made in the last day?
+
+## Sprint 3
+* **Type 1:** What is the most reported bug category?
+
+* **Type 2:** Which neighborhood has the most felonies?
+
+* **TYPE CESAR:** -AQUI FALTA LO DE CESAR EN EL SPRINT 3-
+
+## Sprint 4
+* **Type 5:** Which is the Neigborhood with the most reports?
+
+* **Type Gwen:** -AQUI FALTA LO DE CESAR EN EL SPRINT 5-
+
+* **Type Cesar** -AQUI FALTA LO DE CESAR EN EL SPRINT 4-
+
 
 ## Eventual Connectivity Strategies
 
@@ -233,6 +262,24 @@ This is the main file where the network method is located. Then each controller 
 The video can be found in the following link: 
 
 https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Coonectivity.mov
+
+## Android 
+
+
+In Flutter/Dart, every time that the user tries to go to another view or use a function that needs Internet (such as submitting data) we first check the state of the user connection.
+
+![Imagen de WhatsApp 2023-11-06 a las 22 44 37_5e83c09d](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/dc0eeaa1-5d4c-43fe-9ee0-9c947923fad0)
+
+If the user has an active connection, we allow the change of view or the activity to proceed. Otherwise, we relocate the user to the "NoConnectiviyView", that you can see below. 
+
+![NoConnectivityView(2)](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/101802877/ca501d4c-e0f1-4eef-91f2-f7446c2bffda)
+
+On this view, the user is noticed that he is not connected to Internet. It is heavily suggested that he clicks on the "Retry" button once his connection is back. If he clicks on "Retry" but he still isn't connected, a pop-up will appear explaining more in details that he has to connect to Internet first and he will stay stuck on the same view. 
+However, if he clicks on "Retry" and his connection is back, he will be relocated to the view of what he was doing previously, with the information (input he had already typed in) saved, in most cases. In the following video, you can see the realization of this scenario, we did this in all the views that needed contectivity for Sprint 2,3 and 4.
+
+
+https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/101802877/62ca5ad9-09c6-4518-97b5-c27434658f43
+
 
 ## Local Storage Strategies
 
