@@ -312,6 +312,14 @@ In Android we used Shared Preferences to store some information, Information Reg
 
 ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/103c422c-bc45-404a-a9f8-fd413b702c39)
 
+The following image shows the method used to retrieve the user preferences from SharedPreferences when initializing the AppState class, responsible for holding the values of the different global variables of the app.
+
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/RetrievePreferences.png)
+
+This one shows the method use to update the SharedPreferences after the user saves his settings changes.
+
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/SavePreferences.png)
+
 ## Multi-threading Strategies
 
 e. Specify what is your multi-threading strategy(ies).
