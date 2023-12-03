@@ -240,7 +240,13 @@ a. List all the features that you will deliver in this sprint (including those t
 ## Sprint 4
 * **Type 5:** Which is the Neigborhood with the most reports?
 
-* **Type Gwen:** -AQUI FALTA LO DE CESAR EN EL SPRINT 5-
+* **Type 3:** What is the percentage of usage of the dark mode in the last month ?
+
+* **Type 3:** What is the percentage of users who have the notifications turn on in the last week ? **
+
+* **Type 3:** What is the most commonly used sound volume since the feature was launched ? **
+
+* **Type 5:** As of today, what language is most used by the users ? **
 
 * **Type Cesar** -AQUI FALTA LO DE CESAR EN EL SPRINT 4-
 
