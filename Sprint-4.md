@@ -233,11 +233,16 @@ a. List all the features that you will deliver in this sprint (including those t
 
 * **Type 2:** Which neighborhood has the most felonies?
 
-* **Type 2:** In which neighborhood was the last crime committed?
-
-* **Type 2:** In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) are most of the crime classified?
+* **Type 2:** How close was the last crime committed?
 
 * **Type 3:** What is the most used functionality of the app this past week?
+
+* **Type 4:** Which locality has the least amount of crimes?
+
+* **Type 5:** In which of the four categories (felonies, misdemeanors, felony-misdemeanors, and infractions) are most of the crime classified?
+
+* **Type 5:** In which neighborhoods is most of the crime happening?
+
 
 ## Sprint 4
 * **Type 5:** Which is the neigborhood with the most reports?
