@@ -314,7 +314,8 @@ There are two categories that we saved in the local storage for the functionalit
 
 We are also using the userDefaults to store the last time as a number in the format timeSince1970 the user responded the functionality device usage.
 
-(INSERTAR IMAGEN)
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/Local%20Storage.png)
+
 
 ### Android
 
