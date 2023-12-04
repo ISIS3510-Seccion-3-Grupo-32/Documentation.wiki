@@ -101,7 +101,18 @@ Design, implement and justify micro-optimization strategies within the app. For 
 
 ## IOS
 
-For iOS we implemented several ...
+For iOS we implemented several strategies. We used the list available in the book and in the slides as references. First we went through and removed all the unused assets, such as pictures that originally imported but later used the ios pre-made ones. Another example was removing the app icons uploaded incorrectly as an asset and not as "app icon" in ios. Another task was to comb through the classes, especially the model and controller ones, and removing those that are no longer used due to changes in development.
+
+Unused Assets| Unused Classes
+:-------------------------:|:-------------------------:
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/micro-op%20IOS/removing%20unused%20asssets.png) | ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/micro-op%20IOS/unused%20classes.png)
+
+Another micro-optimization was removing the unused libraries. We also replaced hard-coded layouts with relative ones, that way we used a part of the screen, and not a specific size.
+
+Unused Libraries| Relative Layouts
+:-------------------------:|:-------------------------:
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/micro-op%20IOS/unused%20libraries.png) | ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/micro-op%20IOS/using%20relative.png)
+
 
 ## Android
 
@@ -149,8 +160,6 @@ Finally, we have added a loading view, which the user will see while the app sta
 For Sprint 3 we presented views for Detailed Report, Choose Destination, No conectivity and App Status Report View. 
 
 But for Sprint 4 we are adding new views 
-
-
 
 Ranks OF Crime| Settings View| Select Destination Rout
 :-------------------------:|:-------------------------:|:-------------------------:
