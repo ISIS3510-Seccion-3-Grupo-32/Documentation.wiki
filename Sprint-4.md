@@ -133,6 +133,12 @@ Report Bug view            |  Report Suggestion View          |  Report Crime Vi
 :-------------------------:|:-------------------------:|:-------------------------:
 ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/reportBugView.png)  |  ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/reportSuggestionView.png) |  ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/reportcrimeview.png) 
 
+We also added two views regarding the functionalities of enabling the user location for the correct use of the map and the view that is a survey to ask the user what are the main devices used for a certain functionality.
+
+User device survey view | Request the locations user view
+:-------------------------:|:-------------------------:
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/UserFormView.png) | ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/RequestLocationView.png)
+
 Finally, we have added a loading view, which the user will see while the app starts running
 
 ![main](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/mainview.png)
