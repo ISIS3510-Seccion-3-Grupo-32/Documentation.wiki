@@ -118,7 +118,7 @@ First of all we have included a toolbar in every view and the home view it has b
 
 Toolbar             |  Home View |  Options Addresses
 :-------------------------:|:-------------------------:|:-------------------------:
-![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/toolbar.png)  |  ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/homeview.png) | ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/optionsView.png)
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/toolbar.png)  |  ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/homeview.png) | ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/iosViews/OptionViewUpdated.png)
 
 If within the options view the user selects settings the Settings View will be visible. Then if the profile is chosen the following view comes up, where the use can select a profile picture. If within the profile view the user wants to change addresses then the following view will appear.
 
