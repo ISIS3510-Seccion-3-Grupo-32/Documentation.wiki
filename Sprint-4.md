@@ -280,6 +280,9 @@ The video can be found in the following link:
 
 https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Coonectivity.mov
 
+Also, on the functionality of getting the closest report, as it is retrieving data from the backend, when there is no connectivity the message "Error: Unable to establish a connection. Please check your internet connection" will show as a dialog on screen
+(INSERTAR IMAGEN)
+
 ## Android 
 
 
