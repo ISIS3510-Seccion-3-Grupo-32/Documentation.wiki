@@ -308,9 +308,13 @@ d. Specify what is your local storage strategy(ies).
 
 ### IOS
 
-In IOS, we dealt with small things that did not take up a lot of storage in local storage. There are 2 categories that we saved in the local storage; system settings and saved addresses (that are a maximum of four.) Below part of the code of how the local storage is handled can be seen below in the second category that was mentioned. 
+There are two categories that we saved in the local storage for the functionality of changing addresses; system settings and saved addresses (that are a maximum of four.) Below part of the code of how the local storage is handled can be seen below in the second category that was mentioned. 
 
 ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/ChangeAddressViewController.png)
+
+We are also using the userDefaults to store the last time as a number in the format timeSince1970 the user responded the functionality device usage.
+
+(INSERTAR IMAGEN)
 
 ### Android
 
