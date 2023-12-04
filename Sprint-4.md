@@ -171,6 +171,8 @@ a. List all the features that you will deliver in this sprint (including those t
 * Directions to pre-saved locations
 * Directions to new locations
 * Estimated time for arrival to destination
+* Get the distance of the closest report of the current user location
+* Specify the devices that are mainly used some functionalities of the app
 
 
 * Turn On/Off Notifications
@@ -214,9 +216,16 @@ a. List all the features that you will deliver in this sprint (including those t
 * Light/Dark Mode
 * See the App In French, English Or Spanish
 * Save settings
+* Get the distance of the closest report of the current user location
+* Specify the devices that are mainly used some functionalities of the app
 * AQUI FALTA LO QUE HACE CESAR
 
 ## New Business Questions
+
+* **Type 3:** How many users use the functionalities for other devices enabled by the app (watch, headphones, etc)?
+
+* **Type 4:** What is the percentage of active users using the different functionalities in other devices?
+
 
 ## Android
 
@@ -259,7 +268,9 @@ a. List all the features that you will deliver in this sprint (including those t
 
 * **Type 3:** What is the most commonly used sound volume since the feature was launched ? **
 
-* **Type: 3:** How many users use the functionalities for other devices enabled by the app (watch, headphones, etc)? What is the percentage of these users, taking into account the total of active users?
+* **Type 3:** How many users use the functionalities for other devices enabled by the app (watch, headphones, etc)?
+
+* **Type 4:** What is the percentage of active users using the different functionalities in other devices?
 
 * **Type 5:** As of today, what language is most used by the users ? **
 
