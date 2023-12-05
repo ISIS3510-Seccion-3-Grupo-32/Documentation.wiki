@@ -360,6 +360,7 @@ We also have the following new BQ within Looker based on the user-generated crim
 ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/ad9324a2-1c91-4b55-bae2-f31b8ff3f807)
 
 * Which is the most used language this week? 
+
 ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/3a9e1e71-a049-430e-a213-3d73ef556f96)
 
 
