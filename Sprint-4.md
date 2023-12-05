@@ -345,12 +345,21 @@ We also have the following new BQ within Looker based on the user-generated crim
 
 * **Type 5:** As of today, what language is most used by the users ? **
 
-Dashboard BQs 
+## New Business Questions
 
+* For how many people is dark mode enabled in this past week? (true being enabled and false being disabled)
+
+* How many people have notifications enabled this month? (true being on, and false being off)
+
+* Most people use what sound volume this past week? 
+
+* Which is the neighborhood that has the most felonies reported in the past week?
 ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/1c0229e1-66a9-4255-b986-0cc9179ddc3c)
 
+* In the last year, which is the most reported neighborhood for crimes?
 ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/ad9324a2-1c91-4b55-bae2-f31b8ff3f807)
 
+* Which is the most used language this week? 
 ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/3a9e1e71-a049-430e-a213-3d73ef556f96)
 
 
