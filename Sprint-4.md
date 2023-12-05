@@ -136,7 +136,7 @@ Const keyword| Removal of unused imports
 ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/627e353d-8c91-4127-af2c-ab48e10e8631) | ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/61b3217d-c560-414f-8907-18db791a07d9)
 
 A third optimization consists of the elimination of dead code, unnecessary prints, and redundant variables.
-Removal of dead code| Removal of unused imports
+Removal of dead code| Unboxing/Autoboxing management
 :-------------------------:|:-------------------------:
 ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/f1162b84-b704-4d41-b90d-0e25b42373bf) | ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/2812690e-0b87-4ae6-9012-4b4656c90af8)
 
