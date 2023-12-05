@@ -138,9 +138,7 @@ Const keyword| Removal of unused imports
 A third optimization consists of the elimination of dead code, unnecessary prints, and redundant variables.
 Removal of dead code| Removal of unused imports
 :-------------------------:|:-------------------------:
-![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/f1162b84-b704-4d41-b90d-0e25b42373bf) | ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/61b3217d-c560-414f-8907-18db791a07d9)
-
-
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/f1162b84-b704-4d41-b90d-0e25b42373bf) | ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/2812690e-0b87-4ae6-9012-4b4656c90af8)
 
 **Results**
 As it is possible to appreciate in the image below, in terms of memory, after performing the micro-optimizations, the app size was reduced from more than 100 mbs to 87.1 mbs showing an enormous improvement. On the other hand, in terms of RSS, the memory allocation had a decrement of more than 25%, resulting in an actual RSS of 348.1 mbs.
@@ -148,6 +146,8 @@ As it is possible to appreciate in the image below, in terms of memory, after pe
 
 In terms of rendering time, by making the stateless widgets constant the performance improved, using the same scenario, submitting a crime report. As shown above, the render time and the janks still persist. ;ost of the frame times now treaspass the 17 ms line by less than before, with out showing any full red bar, situation that was recurrent before the optimizations.
 ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/e12c3e4d-0835-4e71-84f3-eb4d32086a23)
+
+Finally, in terms of the network, and backend services communication.
 
 # Views
 
