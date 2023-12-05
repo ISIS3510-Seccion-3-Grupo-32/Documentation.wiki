@@ -262,6 +262,14 @@ Ranks OF Crime| Settings View| Edit Prefered Trip View
 * Save settings
 * Edit the information of a prefered trip.
 
+Dashboard BQs 
+
+![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/1c0229e1-66a9-4255-b986-0cc9179ddc3c)
+
+![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/ad9324a2-1c91-4b55-bae2-f31b8ff3f807)
+
+
+
 ## iOS
 
 ## Sprint 2
