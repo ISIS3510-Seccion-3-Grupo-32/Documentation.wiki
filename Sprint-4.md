@@ -180,8 +180,21 @@ Finally, we have added a loading view, which the user will see while the app sta
 
 ## Android
 
+For Sprint 2 we presented views for Register, Login , Saved Destinations. 
+
+Register| Login| Saved Destinations
+:-------------------------:|:-------------------------:|:-------------------------:
+![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/691d8493-ef4a-4429-a52a-ae36f835f222)| ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/6dfa296c-9f2f-4472-9879-8ce99ed3ee95)|![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/4f91edeb-d3b2-450c-a36c-0c017211be5e)
+
+
 
 For Sprint 3 we presented views for Detailed Report, Choose Destination, No conectivity and App Status Report View. 
+
+
+Detailed Report| Choose Destination| App Status Report
+:-------------------------:|:-------------------------:|:-------------------------:
+![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/54fbdfb9-8b0d-4a20-8b8a-4c72ce9b63b8)| ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/2501b204-4346-4987-a4c4-a46e915321a9)|![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/806fac72-5c3c-4dc6-b483-96c2d6650a03)
+
 
 But for Sprint 4 we are adding new views 
 
