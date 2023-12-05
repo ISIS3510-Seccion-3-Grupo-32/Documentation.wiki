@@ -233,10 +233,10 @@ a. List all the features that you will deliver in this sprint (including those t
 
 For the following Business Questions, we are collecting the data direclty from the user when they answer the User device survey view. This information is sent to the back and analyzed using power BI.
 
-* **Type 3:** How many users use the functionalities for other devices enabled by the app (watch, headphones, etc)?
+* **Type 3:** How many users use the functionalities for other devices enabled by the app (watch, headphones, etc) in the last semester?
 ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/78159223/aac08f60-10de-4017-bf26-ad7bf4432307)
 
-* **Type 4:** What is the percentage of active users using the different functionalities in other devices?
+* **Type 4:** What is the percentage of active users using the different functionalities in other devices in the last semester?
 ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/78159223/f67558db-f40f-41dd-8254-7a2929558647)
 
 
