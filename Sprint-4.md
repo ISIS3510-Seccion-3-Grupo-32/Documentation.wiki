@@ -260,6 +260,27 @@ Ranks OF Crime| Settings View| Edit Prefered Trip View
 * Light/Dark Mode
 * See the App In French, English Or Spanish
 * Save settings
+* Edit the information of a prefered trip.
+
+## iOS
+
+## Sprint 2
+* Log In
+* Register
+* Map location
+
+## Sprint 3 
+* Sign out of account
+* Report a crime at your location
+* Reload last page when Internet connection was lost
+* Dont lose the information inside te reports when closing the app before sending it
+* Report Bugs inside the app
+* Register birth date using a calendar picker
+
+## Sprint 4
+* Get Information About The Neigborhood With Most Crime Reports
+* Light/Dark Mode
+* Save settings
 * Get the distance of the closest report of the current user location
 * Specify the devices that are mainly used some functionalities of the app
 * Edit the information of a prefered trip.
