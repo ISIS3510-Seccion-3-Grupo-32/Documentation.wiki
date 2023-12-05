@@ -118,22 +118,27 @@ Another micro optimization is removing the shadow field of db that is declared t
 
 
 ## Android
-In terms of the initial state, the app requires 102.9 mbs for the exectution, allocating a 454.85 mbs of Resident Set Size (RSS) or memory required for the processes executed within the app. Also, it is possible to appreciate how, if the instances are sorted, the heaviest one has 7 instances of 0.7 kb, making explicit how there are not identified memory consuming objects:
+In terms of the initial state, the app requires 102.9 mbs for the execution, allocating 454.85 mbs of Resident Set Size (RSS) or memory required for the processes executed within the app. Also, it is possible to appreciate how, if the instances are sorted, the heaviest one has 7 instances of 0.7 kb, making explicit how there are no identified memory-consuming objects:
 ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/f32a8086-96a9-476c-96be-28cd89852496)
 
-For the communication with the external services, the performance is good in general, however, some of the requests last more than 1 second, only performing the post action, and blocking the main thread, as there are not threads implemented that specific features by the moment:
+For the communication with the external services, the performance is good in general, however, some of the requests last more than 1 second, only performing the post action, and blocking the main thread, as there are no threads implemented that specific features by the moment:
 ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/59442f3d-0210-4044-a0c4-948b9532a20f)
 
-Finally, in terms of the frame analysis there are several janks or slow frames. This situation should be analized, in order to improve the performance within the app. Looking at the image below in detail it posible to see how only 4 of the frames are below the 17 ms, limit that denotates a frame as an slow frame.
+Finally, in terms of the frame analysis, there are several janks or slow frames. This situation should be analyzed, to improve the performance of the app. Looking at the image below in detail it possible to see how only 4 of the frames are below the 17 ms, limit that denotes a frame as a slow frame.
 ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/8a80138d-d741-408c-88fd-ffa1d742afe1)
 ***
 
 **Optimizations**
 
-In Android, the team implemented several strategies in order to improve the performance. First at all, the team started by adding the const keyword to the stateless widgets, variables and objects across the app. The second action executed, in order to improve performance, relies on the removal of not used imports, as shown below.
+In Android, the team implemented several strategies to improve the performance. First of all, the team started by adding the const keyword to the stateless widgets, variables, and objects across the app. The second action executed, to improve performance, relies on the removal of not used imports, as shown below.
 Const keyword| Removal of unused imports
 :-------------------------:|:-------------------------:
 ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/627e353d-8c91-4127-af2c-ab48e10e8631) | ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/61b3217d-c560-414f-8907-18db791a07d9)
+
+A third optimization consists of the elimination of dead code, unnecessary prints, and redundant variables.
+Removal of dead code| Removal of unused imports
+:-------------------------:|:-------------------------:
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/f1162b84-b704-4d41-b90d-0e25b42373bf) | ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/61b3217d-c560-414f-8907-18db791a07d9)
 
 
 
