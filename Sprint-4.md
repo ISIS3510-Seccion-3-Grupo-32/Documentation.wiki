@@ -227,7 +227,7 @@ a. List all the features that you will deliver in this sprint (including those t
 * Save settings
 * Get the distance of the closest report of the current user location
 * Specify the devices that are mainly used some functionalities of the app
-* AQUI FALTA LO QUE HACE CESAR
+* Edit the information of a prefered trip.
 
 ## New Business Questions
 
@@ -273,6 +273,8 @@ For the following Business Questions, we are collecting the data direclty from t
 
 
 ## Sprint 4
+* **Type 2** What is the estimated distance for the user prefered travels?
+
 * **Type 5:** Which is the neigborhood with the most reports?
 
 * **Type 3:** What is the percentage of usage of the dark mode in the last month ?
@@ -287,7 +289,7 @@ For the following Business Questions, we are collecting the data direclty from t
 
 * **Type 5:** As of today, what language is most used by the users ? **
 
-* **Type Cesar** -AQUI FALTA LO DE CESAR EN EL SPRINT 4-
+
 
 
 ## Eventual Connectivity Strategies
@@ -373,7 +375,7 @@ Multi-threading in IOS uses the Grand Central Dispatch, which is a centralized a
 
 As a whole the strategy is to reduce overhead, which means minimizing usage without harming performance or leading to bugs. The code uses main.asyncAfter which is executed in the main thread and after 7 seconds goes to the log in view or the home view as necessary. It is done in the main thread because it changes the UI which can only be handled by the main thread of the app.
 
-### Android -CESAR-
+### Android
 
 In Android we used different techniques of Multi-threading, using Futures with Awaits and Computes to ensure the main thread it's focused on displaying the app and for example the calls that we make to our backend and the awaiting for response from them are not a cause of the app being blocked to the user.
 
@@ -396,8 +398,8 @@ In IOS for our users' profile picture the image is cached with the strategy cach
 
 In Android we used various ways of Cache, those are the following
 
-* Flutter MemoryCache
-* Memory_Cache
+* Flutter Memory Cache
+* Memory Cache
 * Image Cache
 The main difference between the first two it's that Memory_Cache Usses Tuples in internal Hashing to efficent storage of memory, keeping the simplecity of the Key_Variable implementation that we can see here.
 ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/7c429664-4916-4a76-a9a7-1b78f5ce8461)
