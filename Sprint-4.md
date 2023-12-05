@@ -113,6 +113,9 @@ Unused Libraries| Relative Layouts
 :-------------------------:|:-------------------------:
 ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/micro-op%20IOS/unused%20libraries.png) | ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/micro-op%20IOS/using%20relative.png)
 
+Another micro optimization is removing the shadow field of db that is declared twice in the code. This improves the memory space and the compilation process could be slightly faster.
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/micro-op%20IOS/Removing%20shadow%20variable.png)
+
 
 ## Android
 
