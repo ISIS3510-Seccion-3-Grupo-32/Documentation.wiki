@@ -124,7 +124,7 @@ In terms of the initial state, the app requires 102.9 mbs for the execution, all
 For the communication with the external services, the performance is good in general, however, some of the requests last more than 1 second, only performing the post action, and blocking the main thread, as there are no threads implemented that specific features by the moment:
 ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/59442f3d-0210-4044-a0c4-948b9532a20f)
 
-Finally, in terms of the frame analysis, there are several janks or slow frames. This situation should be analyzed, to improve the performance of the app. Looking at the image below in detail it possible to see how only 4 of the frames are below the 17 ms, limit that denotes a frame as a slow frame.
+Finally, in terms of the frame analysis, there are several janks or slow frames. This situation should be analyzed, to improve the performance of the app. Looking at the image below in detail it is possible to see how only 4 of the frames are below the 17 ms, limit that denotes a frame as a slow frame.
 ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/8a80138d-d741-408c-88fd-ffa1d742afe1)
 ***
 
@@ -144,16 +144,16 @@ Removal of dead code| Removal of unused imports
 As it is possible to appreciate in the image below, in terms of memory, after performing the micro-optimizations, the app size was reduced from more than 100 mbs to 87.1 mbs showing an enormous improvement. On the other hand, in terms of RSS, the memory allocation had a decrement of more than 25%, resulting in an actual RSS of 348.1 mbs.
 ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/c37d1842-babd-4959-b20a-0973fd1e6f25)
 
-In terms of rendering time, by making the stateless widgets constant the performance improved, using the same scenario, submitting a crime report. As shown above, the render time and the janks still persist. ;ost of the frame times now treaspass the 17 ms line by less than before, with out showing any full red bar, situation that was recurrent before the optimizations.
+In terms of rendering time, by making the stateless widgets constant the performance improved, using the same scenario, submitting a crime report. As shown above, the render time and the janks persist. ; most of the frame times now trespass the 17 ms line by less than before, without showing any full red bar, a situation that was recurrent before the optimizations.
 ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/e12c3e4d-0835-4e71-84f3-eb4d32086a23)
 
-Finally, in terms of the network, and backend services communication.
+Finally, in terms of the network and backend services communication, although the times remain the same, by including compute functions, the processes are executed in a different thread, not blocking the main thread, a situation that does not represent a micro optimization, but an important performance improvement.
 
 # Views
 
 ## IOS
 
-For Sprint 2 we presented views for Log In, Registration, Home Screen and History of Travels View. Since then we have implemented many more, we will look at them by small groups, or individually, according to similarities.
+For Sprint 2 we presented views for Log In, Registration, Home Screen, and History of Travels View. Since then we have implemented many more, we will look at them by small groups, or individually, according to similarities.
 
 First of all we have included a toolbar in every view and the home view it has been improved. As far as new views we have a new options view, accessible from the toolbar from the three lines.  They look like this:
 
