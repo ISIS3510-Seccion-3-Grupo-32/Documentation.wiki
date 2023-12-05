@@ -119,6 +119,11 @@ Another micro optimization is removing the shadow field of db that is declared t
 
 ## Android
 
+In Android, the team implemented several strategies in order to improve the performance. First at all, the team started by adding the const keyword to the stateless widgets, variables and objects across the app. The second action executed, in order to improve performance, relies on the removal of not used imports, as shown below.
+Const keyword| Removal of unused imports
+:-------------------------:|:-------------------------:
+![](<img width="275" alt="image" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/627e353d-8c91-4127-af2c-ab48e10e8631">) | ![](<img width="377" alt="image" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/61b3217d-c560-414f-8907-18db791a07d9">)
+
 
 
 # Views
