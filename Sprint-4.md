@@ -232,11 +232,6 @@ Ranks OF Crime| Settings View| Edit Prefered Trip View
 * View travel history
 
 
-
-
-
-
-
 ## Android 
 
 ## Sprint 2
@@ -302,6 +297,10 @@ For the following Business Questions, we are collecting the data direclty from t
 
 * **Type 4:** What is the percentage of active users using the different functionalities in other devices in the last semester?
 ![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/78159223/f67558db-f40f-41dd-8254-7a2929558647)
+
+We also have the following new BQ within Looker based on the user-generated crime reports
+
+![img](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/BQ_IOS_2.png)
 
 
 ## Android
