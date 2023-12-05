@@ -392,6 +392,21 @@ In IOS for our users' profile picture the image is cached with the strategy cach
 
 ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Image.png)
 
+### Android
+
+In Android we used various ways of Cache, those are the following
+
+* Flutter MemoryCache
+* Memory_Cache
+* Image Cache
+The main difference between the first two it's that Memory_Cache Usses Tuples in internal Hashing to efficent storage of memory, keeping the simplecity of the Key_Variable implementation that we can see here.
+![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/7c429664-4916-4a76-a9a7-1b78f5ce8461)
+
+![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/cbf1a300-e1cb-4e69-bbd0-8a4f827c56ae)
+
+![image](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/60206565/c118313a-d92c-48fd-82de-11b3b1629020)
+Image Cache it's used to fetch an image in the internet and store it in Cache using inner structures that are optimal for image storage
+
 # Ethics Component
 
 [Link to Video](https://youtu.be/VIA6SobUG0o)
