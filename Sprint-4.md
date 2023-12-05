@@ -188,8 +188,6 @@ Ranks OF Crime| Settings View| Edit Prefered Trip View
 
 ## List of all functionalities
 
-a. List all the features that you will deliver in this sprint (including those that you already had in Sprint 2, You should differentiate which functionalities correspond to Sprint2 , which to sprint 3 and which to sprint 4).
-
 * Loading Screen
 
 
@@ -313,7 +311,6 @@ For the following Business Questions, we are collecting the data direclty from t
 
 ## Eventual Connectivity Strategies
 
-c. Specify what is your eventual connectivity strategy(ies).
 
 ## IOS
 
@@ -355,7 +352,6 @@ https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/101802877/62
 
 ## Local Storage Strategies
 
-d. Specify what is your local storage strategy(ies).
 
 ### IOS
 
@@ -384,8 +380,6 @@ This one shows the method use to update the SharedPreferences after the user sav
 
 ## Multi-threading Strategies
 
-e. Specify what is your multi-threading strategy(ies).
-
 ### IOS
 
 Multi-threading in IOS uses the Grand Central Dispatch, which is a centralized and user friendly way to handle concurrency and multi-threading. We use it often in IOS, the following code is just one example.
@@ -405,7 +399,6 @@ In Android we used different techniques of Multi-threading, using Futures with A
 
 ## Caching Strategies
 
-f. Specify what is your caching strategy(ies).
 
 ### IOS
 
