@@ -163,7 +163,7 @@ But for Sprint 4 we are adding new views
 
 Ranks OF Crime| Settings View| Edit Prefered Trip View
 :-------------------------:|:-------------------------:|:-------------------------:
-![Crime Ranks](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/Rankis%20of%20crime.jpg)  |  ![Settings View](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/Settings%20View.jpg)| ![Edit Prefered Trip View] (https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/EditTripDetailsView.jpg)
+![Crime Ranks](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/Rankis%20of%20crime.jpg)  |  ![Settings View](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/Settings%20View.jpg)| ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/blob/main/Pictures/Sprint4/EditTripDetailsView.jpg)
 
 # Functionalities and design details
 
