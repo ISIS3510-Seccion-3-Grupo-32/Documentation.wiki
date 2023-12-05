@@ -118,11 +118,13 @@ Another micro optimization is removing the shadow field of db that is declared t
 
 
 ## Android
+In terms of the initial state, the app requires 102.9 mbs for the exectution, allocating a 454.85 mbs of Resident Set Size (RSS) or memory required for the processes executed within the app. Also, it is possible to appreciate how, if the instances are sorted, the heaviest one has 7 instances of 0.7 kb, making explicit how there are not identified memory consuming objects:
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/f32a8086-96a9-476c-96be-28cd89852496)
 
 In Android, the team implemented several strategies in order to improve the performance. First at all, the team started by adding the const keyword to the stateless widgets, variables and objects across the app. The second action executed, in order to improve performance, relies on the removal of not used imports, as shown below.
 Const keyword| Removal of unused imports
 :-------------------------:|:-------------------------:
-![](<img width="275" alt="image" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/627e353d-8c91-4127-af2c-ab48e10e8631">) | ![](<img width="377" alt="image" src="https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/61b3217d-c560-414f-8907-18db791a07d9">)
+![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/627e353d-8c91-4127-af2c-ab48e10e8631) | ![](https://github.com/ISIS3510-Seccion-3-Grupo-32/Documentation/assets/69643723/61b3217d-c560-414f-8907-18db791a07d9)
 
 
 
